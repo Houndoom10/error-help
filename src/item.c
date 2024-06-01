@@ -18,6 +18,7 @@
 #include "constants/item_effects.h"
 #include "constants/hold_effects.h"
 #include "data/pokemon/item_effects.h"
+#include "data/items.h"
 
 static bool8 CheckPyramidBagHasItem(u16 itemId, u16 count);
 static bool8 CheckPyramidBagHasSpace(u16 itemId, u16 count);
