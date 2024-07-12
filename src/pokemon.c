@@ -5181,6 +5181,7 @@ static const u16 sUniversalMoves[] =
     MOVE_ATTRACT,
     MOVE_TAKE_DOWN,
     MOVE_DOUBLE_EDGE,
+    MOVE_SWORDS_DANCE,
     MOVE_BIDE,
     MOVE_SUBSTITUTE,
     MOVE_HEADBUTT,

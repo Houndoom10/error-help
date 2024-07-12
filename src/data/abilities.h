@@ -684,6 +684,13 @@ const struct Ability gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 6,
     },
 
+    [ABILITY_IRON_HEEL] = 
+    {
+        .name = _("Iron Heel"),
+        .description = COMPOUND_STRING("Boosts kicking moves."),
+        .aiRating = 6,
+    },
+
     [ABILITY_POISON_HEAL] =
     {
         .name = _("Poison Heal"),
