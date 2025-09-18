@@ -14770,7 +14770,7 @@ const struct Item gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_GLARE,
+        .secondaryId = MOVE_ROLLING_KICK,
     },
 
     [ITEM_TM338] =
