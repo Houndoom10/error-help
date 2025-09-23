@@ -132064,7 +132064,7 @@
     ],
     "TutorMoves": []
   },
-  "MEOWSTIC_MALE": {
+  "MEOWSTIC_M": {
     "LevelMoves": [
       {
         "Level": 1,
@@ -166023,7 +166023,7 @@
     ],
     "TutorMoves": []
   },
-  "INDEEDEE_MALE": {
+  "INDEEDEE_M": {
     "LevelMoves": [
       {
         "Level": 1,
@@ -168666,7 +168666,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-  "URSHIFU_SINGLE_STRIKE_STYLE": {
+  "URSHIFU_SINGLE_STRIKE": {
     "LevelMoves": [
       {
         "Level": 0,
@@ -170029,7 +170029,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-  "CALYREX_ICE_RIDER": {
+  "CALYREX_ICE": {
     "LevelMoves": [
       {
         "Level": 1,
@@ -170297,7 +170297,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-  "CALYREX_SHADOW_RIDER": {
+  "CALYREX_SHADOW": {
     "LevelMoves": [
       {
         "Level": 1,
@@ -174127,7 +174127,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-  "OINKOLOGNE_FEMALE": {
+  "OINKOLOGNE_F": {
     "LevelMoves": [
       {
         "Level": 1,
