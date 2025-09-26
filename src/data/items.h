@@ -4373,7 +4373,6 @@ const struct Item gItemsInfo[] =
 
     [ITEM_HONEY] =
     {
-<<<<<<< HEAD
         .name = ITEM_NAME("Honey"),
         .pluralName = ITEM_PLURAL_NAME("Honey"),
         .price = (I_PRICE < GEN_5) ? 100 : ((I_PRICE < GEN_8) ? 300 : 900),
@@ -12602,7 +12601,6 @@ const struct Item gItemsInfo[] =
 
     [ITEM_TM_FRUSTRATION] =
     {
-<<<<<<< HEAD
         .name = _("TM21"),
         .price = 3000,
         .description = COMPOUND_STRING(
@@ -13691,7 +13689,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BRINE,
     },
 
-    [ITEM_TM111] =
+    [ITEM_TM_CHARGE_BEAM] =
     {
         .name = _("TM111"),
         .price = 3000,
@@ -13703,7 +13701,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CHARGE_BEAM,
     },
 
-    [ITEM_TM112] =
+    [ITEM_TM_DRAGON_PULSE] =
     {
         .name = _("TM112"),
         .price = 3000,
@@ -13715,7 +13713,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DRAGON_PULSE,
     },
 
-    [ITEM_TM113] =
+    [ITEM_TM_DRAIN_PUNCH] =
     {
         .name = _("TM113"),
         .price = 3000,
@@ -13727,7 +13725,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DRAIN_PUNCH,
     },
 
-    [ITEM_TM114] =
+    [ITEM_TM_WILL_O_WISP] =
     {
         .name = _("TM114"),
         .price = 3000,
@@ -13739,7 +13737,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WILL_O_WISP,
     },
 
-    [ITEM_TM115] =
+    [ITEM_TM_SILVER_WIND] =
     {
         .name = _("TM115"),
         .price = 3000,
@@ -13751,7 +13749,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SILVER_WIND,
     },
 
-    [ITEM_TM116] =
+    [ITEM_TM_EMBARGO] =
     {
         .name = _("TM116"),
         .price = 3000,
@@ -13763,7 +13761,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_EMBARGO,
     },
 
-    [ITEM_TM117] =
+    [ITEM_TM_SHADOW_CLAW] =
     {
         .name = _("TM117"),
         .price = 3000,
@@ -13775,7 +13773,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SHADOW_CLAW
     },
 
-    [ITEM_TM118] =
+    [ITEM_TM_PAYBACK] =
     {
         .name = _("TM118"),
         .price = 3000,
@@ -13787,7 +13785,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PAYBACK,
     },
 
-    [ITEM_TM119] =
+    [ITEM_TM_RECYCLE] =
     {
         .name = _("TM119"),
         .price = 3000,
@@ -13799,7 +13797,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_RECYCLE,
     },
 
-    [ITEM_TM120] =
+    [ITEM_TM_GIGA_IMPACT] =
     {
         .name = _("TM120"),
         .price = 3000,
@@ -13811,7 +13809,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GIGA_IMPACT,
     },
 
-    [ITEM_TM121] =
+    [ITEM_TM_ROCK_POLISH] =
     {
         .name = _("TM121"),
         .price = 3000,
@@ -13823,7 +13821,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ROCK_POLISH,
     },
 
-    [ITEM_TM122] =
+    [ITEM_TM_STONE_EDGE] =
     {
         .name = _("TM122"),
         .price = 3000,
@@ -13835,7 +13833,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_STONE_EDGE,
     },
 
-    [ITEM_TM123] =
+    [ITEM_TM_AVALANCHE] =
     {
         .name = _("TM123"),
         .price = 3000,
@@ -13847,7 +13845,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_AVALANCHE,
     },
 
-    [ITEM_TM124] =
+    [ITEM_TM_GYRO_BALL] =
     {
         .name = _("TM124"),
         .price = 3000,
@@ -13859,7 +13857,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GYRO_BALL,
     },
 
-    [ITEM_TM125] =
+    [ITEM_TM_STEALTH_ROCK] =
     {
         .name = _("TM125"),
         .price = 3000,
@@ -13871,7 +13869,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_STEALTH_ROCK,
     },
 
-    [ITEM_TM126] =
+    [ITEM_TM_CAPTIVATE] =
     {
         .name = _("TM126"),
         .price = 3000,
@@ -13883,7 +13881,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CAPTIVATE,
     },
 
-    [ITEM_TM127] =
+    [ITEM_TM_DARK_PULSE] =
     {
         .name = _("TM127"),
         .price = 3000,
@@ -13895,7 +13893,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DARK_PULSE,
     },
 
-    [ITEM_TM128] =
+    [ITEM_TM_X_SCISSOR] =
     {
         .name = _("TM128"),
         .price = 3000,
@@ -13907,7 +13905,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_X_SCISSOR,
     },
 
-    [ITEM_TM129] =
+    [ITEM_TM_NATURAL_GIFT] =
     {
         .name = _("TM129"),
         .price = 3000,
@@ -13919,7 +13917,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_NATURAL_GIFT,
     },
 
-    [ITEM_TM130] =
+    [ITEM_TM_POISON_JAB] =
     {
         .name = _("TM130"),
         .price = 3000,
@@ -13931,7 +13929,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_POISON_JAB,
     },
 
-    [ITEM_TM131] =
+    [ITEM_TM_GRASS_KNOT] =
     {
         .name = _("TM131"),
         .price = 3000,
@@ -13943,7 +13941,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GRASS_KNOT,
     },
 
-    [ITEM_TM132] =
+    [ITEM_TM_PLUCK] =
     {
         .name = _("TM132"),
         .price = 3000,
@@ -13955,7 +13953,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PLUCK,
     },
 
-    [ITEM_TM133] =
+    [ITEM_TM_U_TURN] =
     {
         .name = _("TM133"),
         .price = 3000,
@@ -13967,7 +13965,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_U_TURN,
     },
 
-    [ITEM_TM134] =
+    [ITEM_TM_FLASH_CANNON] =
     {
         .name = _("TM134"),
         .price = 3000,
@@ -13979,7 +13977,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FLASH_CANNON,
     },
 
-    [ITEM_TM135] =
+    [ITEM_TM_TRICK_ROOM] =
     {
         .name = _("TM135"),
         .price = 3000,
@@ -13991,7 +13989,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TRICK_ROOM,
     },
 
-    [ITEM_TM136] =
+    [ITEM_TM_HONE_CLAWS] =
     {
         .name = _("TM136"),
         .price = 3000,
@@ -14003,7 +14001,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HONE_CLAWS,
     },
 
-    [ITEM_TM137] =
+    [ITEM_TM_PSYSHOCK] =
     {
         .name = _("TM137"),
         .price = 3000,
@@ -14015,7 +14013,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PSYSHOCK,
     },
 
-    [ITEM_TM138] =
+    [ITEM_TM_VENOSHOCK] =
     {
         .name = _("TM138"),
         .price = 3000,
@@ -14027,7 +14025,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_VENOSHOCK,
     },
 
-    [ITEM_TM139] =
+    [ITEM_TM_TELKINESIS] =
     {
         .name = _("TM139"),
         .price = 3000,
@@ -14039,7 +14037,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TELEKINESIS,
     },
 
-    [ITEM_TM140] =
+    [ITEM_TM_SMACK_DOWN] =
     {
         .name = _("TM140"),
         .price = 3000,
@@ -14051,7 +14049,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SMACK_DOWN
     },
 
-    [ITEM_TM141] =
+    [ITEM_TM_SLUDGE_WAVE] =
     {
         .name = _("TM141"),
         .price = 3000,
@@ -14063,7 +14061,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SLUDGE_WAVE,
     },
 
-    [ITEM_TM142] =
+    [ITEM_TM_FLAME_CHARGE] =
     {
         .name = _("TM142"),
         .price = 3000,
@@ -14075,7 +14073,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FLAME_CHARGE,
     },
 
-    [ITEM_TM143] =
+    [ITEM_TM_LOW_SWEEP] =
     {
         .name = _("TM143"),
         .price = 3000,
@@ -14087,7 +14085,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LOW_SWEEP,
     },
 
-    [ITEM_TM144] =
+    [ITEM_TM_ROUND] =
     {
         .name = _("TM144"),
         .price = 3000,
@@ -14099,7 +14097,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ROUND,
     },
 
-    [ITEM_TM145] =
+    [ITEM_TM_ECHOED_VOICE] =
     {
         .name = _("TM145"),
         .price = 3000,
@@ -14111,7 +14109,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ECHOED_VOICE,
     },
 
-    [ITEM_TM146] =
+    [ITEM_TM_ALLY_SWITCH] =
     {
         .name = _("TM146"),
         .price = 3000,
@@ -14123,7 +14121,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ALLY_SWITCH,
     },
 
-    [ITEM_TM147] =
+    [ITEM_TM_SCALD] =
     {
         .name = _("TM147"),
         .price = 3000,
@@ -14135,7 +14133,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SCALD,
     },
 
-    [ITEM_TM148] =
+    [ITEM_TM_FLING] =
     {
         .name = _("TM148"),
         .price = 3000,
@@ -14147,7 +14145,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FLING,
     },
 
-    [ITEM_TM149] =
+    [ITEM_TM_SKY_DROP] =
     {
         .name = _("TM149"),
         .price = 3000,
@@ -14159,7 +14157,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SKY_DROP,
     },
 
-    [ITEM_TM150] =
+    [ITEM_TM_INCINERATE] =
     {
         .name = _("TM150"),
         .price = 3000,
@@ -14171,7 +14169,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_INCINERATE,
     },
 
-    [ITEM_TM151] =
+    [ITEM_TM_QUASH] =
     {
         .name = _("TM151"),
         .price = 3000,
@@ -14183,7 +14181,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_QUASH,
     },
 
-    [ITEM_TM152] =
+    [ITEM_TM_ACROBATICS] =
     {
         .name = _("TM152"),
         .price = 3000,
@@ -14195,7 +14193,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ACROBATICS,
     },
 
-    [ITEM_TM153] =
+    [ITEM_TM_RETALIATE] =
     {
         .name = _("TM153"),
         .price = 3000,
@@ -14207,7 +14205,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_RETALIATE,
     },
 
-    [ITEM_TM154] =
+    [ITEM_TM_VOLT_SWITCH] =
     {
         .name = _("TM154"),
         .price = 3000,
@@ -14219,7 +14217,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_VOLT_SWITCH,
     },
 
-    [ITEM_TM155] =
+    [ITEM_TM_STRUGGLE_BUG] =
     {
         .name = _("TM155"),
         .price = 3000,
@@ -14228,10 +14226,10 @@ const struct Item gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-        .secondaryId = MOVE_STRUGGLE,
+        .secondaryId = MOVE_STRUGGLE_BUG,
     },
 
-    [ITEM_TM156] =
+    [ITEM_TM_BULLDOZE] =
     {
         .name = _("TM156"),
         .price = 3000,
@@ -14243,7 +14241,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BULLDOZE,
     },
 
-    [ITEM_TM157] =
+    [ITEM_TM_FROST_BREATH] =
     {
         .name = _("TM157"),
         .price = 3000,
@@ -14255,7 +14253,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FROST_BREATH,
     },
 
-    [ITEM_TM158] =
+    [ITEM_TM_DRAGON_TAIL] =
     {
         .name = _("TM158"),
         .price = 3000,
@@ -14267,7 +14265,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DRAGON_TAIL,
     },
 
-    [ITEM_TM159] =
+    [ITEM_TM_WORK_UP] =
     {
         .name = _("TM159"),
         .price = 3000,
@@ -14279,7 +14277,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WORK_UP, 
     },
 
-    [ITEM_TM160] =
+    [ITEM_TM_WILD_CHARGE] =
     {
         .name = _("TM160"),
         .price = 3000,
@@ -14291,7 +14289,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WILD_CHARGE,
     },
 
-    [ITEM_TM161] =
+    [ITEM_TM_SNARL] =
     {
         .name = _("TM161"),
         .price = 3000,
@@ -14303,7 +14301,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SNARL,
     },
 
-    [ITEM_TM162] =
+    [ITEM_TM_INFESTATION] =
     {
         .name = _("TM162"),
         .price = 3000,
@@ -14315,7 +14313,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_INFESTATION,
     },
 
-    [ITEM_TM163] =
+    [ITEM_TM_POWER_UP_PUNCH] =
     {
         .name = _("TM163"),
         .price = 3000,
@@ -14327,7 +14325,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_POWER_UP_PUNCH,
     },
 
-    [ITEM_TM164] =
+    [ITEM_TM_DAZZLING_GLEAM] =
     {
         .name = _("TM164"),
         .price = 3000,
@@ -14339,7 +14337,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DAZZLING_GLEAM,
     },
 
-    [ITEM_TM165] =
+    [ITEM_TM_CONFIDE] =
     {
         .name = _("TM165"),
         .price = 3000,
@@ -14351,7 +14349,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CONFIDE,
     },
 
-    [ITEM_TM166] =
+    [ITEM_TM_LEECH_LIFE] =
     {
         .name = _("TM166"),
         .price = 3000,
@@ -14363,7 +14361,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LEECH_LIFE,
     },
 
-    [ITEM_TM167] =
+    [ITEM_TM_SMART_STRIKE] =
     {
         .name = _("TM167"),
         .price = 3000,
@@ -14375,7 +14373,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SMART_STRIKE,
     },
 
-    [ITEM_TM168] =
+    [ITEM_TM_AURORA_VEIL] =
     {
         .name = _("TM168"),
         .price = 3000,
@@ -14387,7 +14385,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_AURORA_VEIL,
     },
 
-    [ITEM_TM169] =
+    [ITEM_TM_HELPING_HAND] =
     {
         .name = _("TM169"),
         .price = 3000,
@@ -14399,7 +14397,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HELPING_HAND,
     },
 
-    [ITEM_TM170] =
+    [ITEM_TM_OUTRAGE] =
     {
         .name = _("TM170"),
         .price = 3000,
@@ -14411,7 +14409,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_OUTRAGE,
     },
 
-    [ITEM_TM171] =
+    [ITEM_TM_PLAY_ROUGH] =
     {
         .name = _("TM171"),
         .price = 3000,
@@ -14423,7 +14421,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PLAY_ROUGH,
     },
 
-    [ITEM_TM172] =
+    [ITEM_TM_SUPERPOWER] =
     {
         .name = _("TM172"),
         .price = 3000,
@@ -14435,7 +14433,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SUPERPOWER,
     },
 
-    [ITEM_TM173] =
+    [ITEM_TM_DRILL_RUN] =
     {
         .name = _("TM173"),
         .price = 3000,
@@ -14447,7 +14445,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DRILL_RUN,
     },
 
-    [ITEM_TM174] =
+    [ITEM_TM_MEGAHORN] =
     {
         .name = _("TM174"),
         .price = 3000,
@@ -14459,7 +14457,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_MEGAHORN,
     },
 
-    [ITEM_TM175] =
+    [ITEM_TM_PIN_MISSILE] =
     {
         .name = _("TM175"),
         .price = 3000,
@@ -14471,7 +14469,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PIN_MISSILE,
     },
 
-    [ITEM_TM176] =
+    [ITEM_TM_MAGICAL_LEAF] =
     {
         .name = _("TM176"),
         .price = 3000,
@@ -14483,7 +14481,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_MAGICAL_LEAF,
     },
 
-    [ITEM_TM177] =
+    [ITEM_TM_FIRE_SPIN] =
     {
         .name = _("TM177"),
         .price = 3000,
@@ -14495,7 +14493,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FIRE_SPIN,
     },
 
-    [ITEM_TM178] =
+    [ITEM_TM_SCREECH] =
     {
         .name = _("TM178"),
         .price = 3000,
@@ -14507,7 +14505,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SCREECH,
     },
 
-    [ITEM_TM179] =
+    [ITEM_TM_SCARY_FACE] =
     {
         .name = _("TM179"),
         .price = 3000,
@@ -14519,7 +14517,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SCARY_FACE,
     },
 
-    [ITEM_TM180] =
+    [ITEM_TM_CHARM] =
     {
         .name = _("TM180"),
         .price = 3000,
@@ -14531,7 +14529,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CHARM,
     },
 
-    [ITEM_TM181] =
+    [ITEM_TM_WHIRLPOOL] =
     {
         .name = _("TM181"),
         .price = 3000,
@@ -14543,7 +14541,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WHIRLPOOL, 
     },
 
-    [ITEM_TM182] =
+    [ITEM_TM_BEAT_UP] =
     {
         .name = _("TM182"),
         .price = 3000,
@@ -14555,7 +14553,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BEAT_UP,
     },
 
-    [ITEM_TM183] =
+    [ITEM_TM_REVENGE] =
     {
         .name = _("TM183"),
         .price = 3000,
@@ -14567,7 +14565,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_REVENGE,
     },
 
-    [ITEM_TM184] =
+    [ITEM_TM_IMPRISON] =
     {
         .name = _("TM184"),
         .price = 3000,
@@ -14579,7 +14577,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_IMPRISON,
     },
 
-    [ITEM_TM185] =
+    [ITEM_TM_WEATHER_BALL] =
     {
         .name = _("TM185"),
         .price = 3000,
@@ -14591,7 +14589,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WEATHER_BALL,
     },
 
-    [ITEM_TM186] =
+    [ITEM_TM_FAKE_TEARS] =
     {
         .name = _("TM186"),
         .price = 3000,
@@ -14603,7 +14601,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FAKE_TEARS,
     },
 
-    [ITEM_TM187] =
+    [ITEM_TM_SAND_TOMB] =
     {
         .name = _("TM187"),
         .price = 3000,
@@ -14615,7 +14613,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SAND_TOMB,
     },
 
-    [ITEM_TM188] =
+    [ITEM_TM_ICICLE_SPEAR] =
     {
         .name = _("TM188"),
         .price = 3000,
@@ -14627,7 +14625,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ICICLE_SPEAR,
     },
 
-    [ITEM_TM189] =
+    [ITEM_TM_BOUNCE] =
     {
         .name = _("TM189"),
         .price = 3000,
@@ -14639,7 +14637,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BOUNCE,
     },
 
-    [ITEM_TM190] =
+    [ITEM_TM_MUD_SHOT] =
     {
         .name = _("TM190"),
         .price = 3000,
@@ -14651,7 +14649,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_MUD_SHOT,
     },
 
-    [ITEM_TM191] =
+    [ITEM_TM_ROCK_BLAST] =
     {
         .name = _("TM191"),
         .price = 3000,
@@ -14663,7 +14661,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ROCK_BLAST,
     },
 
-    [ITEM_TM192] =
+    [ITEM_TM_ASSURANCE] =
     {
         .name = _("TM192"),
         .price = 3000,
@@ -14675,7 +14673,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ASSURANCE,
     },
 
-    [ITEM_TM193] =
+    [ITEM_TM_POWER_SWAP] =
     {
         .name = _("TM193"),
         .price = 3000,
@@ -14687,7 +14685,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_POWER_SWAP,
     },
 
-    [ITEM_TM194] =
+    [ITEM_TM_GUARD_SWAP] =
     {
         .name = _("TM194"),
         .price = 3000,
@@ -14699,7 +14697,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GUARD_SWAP,
     },
 
-    [ITEM_TM195] =
+    [ITEM_TM_SPEED_SWAP] =
     {
         .name = _("TM195"),
         .price = 3000,
@@ -14711,7 +14709,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SPEED_SWAP,
     },
 
-    [ITEM_TM196] =
+    [ITEM_TM_THUNDER_FANG] =
     {
         .name = _("TM196"),
         .price = 3000,
@@ -14723,7 +14721,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_THUNDER_FANG,
     },
 
-    [ITEM_TM197] =
+    [ITEM_TM_FIRE_FANG] =
     {
         .name = _("TM197"),
         .price = 3000,
@@ -14735,7 +14733,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FIRE_FANG,
     },
 
-    [ITEM_TM198] =
+    [ITEM_TM_ICE_FANG] =
     {
         .name = _("TM198"),
         .price = 3000,
@@ -14747,7 +14745,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ICE_FANG, 
     },
 
-    [ITEM_TM199] =
+    [ITEM_TM_PSYCHO_CUT] =
     {
         .name = _("TM199"),
         .price = 3000,
@@ -14759,7 +14757,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PSYCHO_CUT,
     },
 
-    [ITEM_TM200] =
+    [ITEM_TM_WONDER_ROOM] =
     {
         .name = _("TM200"),
         .price = 3000,
@@ -14771,7 +14769,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WONDER_ROOM,
     },
 
-    [ITEM_TM201] =
+    [ITEM_TM_MAGIC_ROOM] =
     {
         .name = _("TM201"),
         .price = 3000,
@@ -14783,7 +14781,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_MAGIC_ROOM,
     },
 
-    [ITEM_TM202] =
+    [ITEM_TM_CROSS_POISON] =
     {
         .name = _("TM202"),
         .price = 3000,
@@ -14795,7 +14793,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CROSS_POISON,
     },
 
-    [ITEM_TM203] =
+    [ITEM_TM_HEX] =
     {
         .name = _("TM203"),
         .price = 3000,
@@ -14807,7 +14805,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HEX,
     },
 
-    [ITEM_TM204] =
+    [ITEM_TM_ELECTROWEB] =
     {
         .name = _("TM204"),
         .price = 3000,
@@ -14819,7 +14817,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ELECTROWEB,
     },
 
-    [ITEM_TM205] =
+    [ITEM_TM_RAZOR_SHELL] =
     {
         .name = _("TM205"),
         .price = 3000,
@@ -14831,7 +14829,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_RAZOR_SHELL,
     },
 
-    [ITEM_TM206] =
+    [ITEM_TM_TAIL_SLAP] =
     {
         .name = _("TM206"),
         .price = 3000,
@@ -14843,7 +14841,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TAIL_SLAP,
     },
 
-    [ITEM_TM207] =
+    [ITEM_TM_PHANTOM_FORCE] =
     {
         .name = _("TM207"),
         .price = 3000,
@@ -14855,7 +14853,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PHANTOM_FORCE,
     },
 
-    [ITEM_TM208] =
+    [ITEM_TM_DRAINING_KISS] =
     {
         .name = _("TM208"),
         .price = 3000,
@@ -14867,7 +14865,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DRAINING_KISS,
     },
 
-    [ITEM_TM209] =
+    [ITEM_TM_GRASSY_TERRAIN] =
     {
         .name = _("TM209"),
         .price = 3000,
@@ -14879,7 +14877,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GRASSY_TERRAIN,
     },
 
-    [ITEM_TM210] =
+    [ITEM_TM_MISTY_TERRAIN] =
     {
         .name = _("TM210"),
         .price = 3000,
@@ -14891,7 +14889,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_MISTY_TERRAIN,
     },
 
-    [ITEM_TM211] =
+    [ITEM_TM_ELECTRIC_TERRAIN] =
     {
         .name = _("TM211"),
         .price = 3000,
@@ -14903,7 +14901,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ELECTRIC_TERRAIN,
     },
 
-    [ITEM_TM212] =
+    [ITEM_TM_PSYCHIC_TERRAIN] =
     {
         .name = _("TM212"),
         .price = 3000,
@@ -14915,7 +14913,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PSYCHIC_TERRAIN,
     },
 
-    [ITEM_TM213] =
+    [ITEM_TM_MYSTICAL_FIRE] =
     {
         .name = _("TM213"),
         .price = 3000,
@@ -14927,7 +14925,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_MYSTICAL_FIRE,
     },
 
-    [ITEM_TM214] =
+    [ITEM_TM_EERIE_IMPULSE] =
     {
         .name = _("TM214"),
         .price = 3000,
@@ -14939,7 +14937,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_EERIE_IMPULSE,
     },
 
-    [ITEM_TM215] =
+    [ITEM_TM_AIR_SLASH] =
     {
         .name = _("TM215"),
         .price = 3000,
@@ -14951,7 +14949,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_AIR_SLASH,
     },
 
-    [ITEM_TM216] =
+    [ITEM_TM_BRUTAL_SWING] =
     {
         .name = _("TM216"),
         .price = 3000,
@@ -14963,7 +14961,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BRUTAL_SWING,
     },
 
-    [ITEM_TM217] =
+    [ITEM_TM_STOMPING_TANTRUM] =
     {
         .name = _("TM217"),
         .price = 3000,
@@ -14975,7 +14973,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_STOMPING_TANTRUM
     },
 
-    [ITEM_TM218] =
+    [ITEM_TM_BREAKING_SWIPE] =
     {
         .name = _("TM218"),
         .price = 3000,
@@ -14987,7 +14985,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BREAKING_SWIPE,
     },
 
-    [ITEM_TM219] =
+    [ITEM_TM_HYDRO_PUMP] =
     {
         .name = _("TM219"),
         .price = 3000,
@@ -14999,7 +14997,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HYDRO_PUMP,
     },
 
-    [ITEM_TM220] =
+    [ITEM_TM_LOW_KICK] =
     {
         .name = _("TM220"),
         .price = 3000,
@@ -15011,7 +15009,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LOW_KICK,
     },
 
-    [ITEM_TM221] =
+    [ITEM_TM_AGILITY] =
     {
         .name = _("TM221"),
         .price = 3000,
@@ -15023,7 +15021,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_AGILITY,
     },
 
-    [ITEM_TM222] =
+    [ITEM_TM_FOCUS_ENERGY] =
     {
         .name = _("TM222"),
         .price = 3000,
@@ -15035,7 +15033,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FOCUS_ENERGY,
     },
 
-    [ITEM_TM223] =
+    [ITEM_TM_AMNESIA] =
     {
         .name = _("TM223"),
         .price = 3000,
@@ -15047,7 +15045,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_AMNESIA,
     },
 
-    [ITEM_TM224] =
+    [ITEM_TM_REVERSAL] =
     {
         .name = _("TM224"),
         .price = 3000,
@@ -15059,7 +15057,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_REVERSAL,
     },
 
-    [ITEM_TM225] =
+    [ITEM_TM_SPIKES] =
     {
         .name = _("TM225"),
         .price = 3000,
@@ -15071,7 +15069,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SPIKES,
     },
 
-    [ITEM_TM226] =
+    [ITEM_TM_BATON_PASS] =
     {
         .name = _("TM226"),
         .price = 3000,
@@ -15083,7 +15081,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BATON_PASS,
     },
 
-    [ITEM_TM227] =
+    [ITEM_TM_ENCORE] =
     {
         .name = _("TM227"),
         .price = 3000,
@@ -15095,7 +15093,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ENCORE,
     },
 
-    [ITEM_TM228] =
+    [ITEM_TM_CRUNCH] =
     {
         .name = _("TM228"),
         .price = 3000,
@@ -15107,7 +15105,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CRUNCH,
     },
 
-    [ITEM_TM229] =
+    [ITEM_TM_FUTURE_SIGHT] =
     {
         .name = _("TM229"),
         .price = 3000,
@@ -15119,7 +15117,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FUTURE_SIGHT,
     },
 
-    [ITEM_TM230] =
+    [ITEM_TM_HEAT_WAVE] =
     {
         .name = _("TM230"),
         .price = 3000,
@@ -15131,7 +15129,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HEAT_WAVE,
     },
 
-    [ITEM_TM231] =
+    [ITEM_TM_TRICK] =
     {
         .name = _("TM231"),
         .price = 3000,
@@ -15143,7 +15141,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TRICK,
     },
 
-    [ITEM_TM232] =
+    [ITEM_TM_BLAZE_KICK] =
     {
         .name = _("TM232"),
         .price = 3000,
@@ -15155,7 +15153,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BLAZE_KICK,
     },
 
-    [ITEM_TM233] =
+    [ITEM_TM_HYPER_VOICE] =
     {
         .name = _("TM233"),
         .price = 3000,
@@ -15167,7 +15165,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HYPER_VOICE,
     },
 
-    [ITEM_TM234] =
+    [ITEM_TM_COSMIC_POWER] =
     {
         .name = _("TM234"),
         .price = 3000,
@@ -15179,7 +15177,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_COSMIC_POWER,
     },
 
-    [ITEM_TM235] =
+    [ITEM_TM_MUDDY_WATER] =
     {
         .name = _("TM235"),
         .price = 3000,
@@ -15191,7 +15189,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_MUDDY_WATER,
     },
 
-    [ITEM_TM236] =
+    [ITEM_TM_IRON_DEFENSE] =
     {
         .name = _("TM236"),
         .price = 3000,
@@ -15203,7 +15201,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_IRON_DEFENSE,
     },
 
-    [ITEM_TM237] =
+    [ITEM_TM_LEAF_BLADE] =
     {
         .name = _("TM237"),
         .price = 3000,
@@ -15215,7 +15213,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LEAF_BLADE,
     },
 
-    [ITEM_TM238] =
+    [ITEM_TM_DRAGON_DANCE] =
     {
         .name = _("TM238"),
         .price = 3000,
@@ -15227,7 +15225,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DRAGON_DANCE,
     },
 
-    [ITEM_TM239] =
+    [ITEM_TM_CLOSE_COMBAT] =
     {
         .name = _("TM239"),
         .price = 3000,
@@ -15239,7 +15237,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CLOSE_COMBAT,
     },
 
-    [ITEM_TM240] =
+    [ITEM_TM_TOXIC_SPIKES] =
     {
         .name = _("TM240"),
         .price = 3000,
@@ -15251,7 +15249,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TOXIC_SPIKES,
     },
 
-    [ITEM_TM241] =
+    [ITEM_TM_FLARE_BLITZ] =
     {
         .name = _("TM241"),
         .price = 3000,
@@ -15263,7 +15261,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FLARE_BLITZ,
     },
 
-    [ITEM_TM242] =
+    [ITEM_TM_AURA_SPHERE] =
     {
         .name = _("TM242"),
         .price = 3000,
@@ -15275,7 +15273,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_AURA_SPHERE,
     },
 
-    [ITEM_TM243] =
+    [ITEM_TM_SEED_BOMB] =
     {
         .name = _("TM243"),
         .price = 3000,
@@ -15287,7 +15285,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SEED_BOMB,
     },
 
-    [ITEM_TM244] =
+    [ITEM_TM_BUG_BUZZ] =
     {
         .name = _("TM244"),
         .price = 3000,
@@ -15299,7 +15297,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BUG_BUZZ,
     },
 
-    [ITEM_TM245] =
+    [ITEM_TM_POWER_GEM] =
     {
         .name = _("TM245"),
         .price = 3000,
@@ -15311,7 +15309,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_POWER_GEM,
     },
 
-    [ITEM_TM246] =
+    [ITEM_TM_BRAVE_BIRD] =
     {
         .name = _("TM246"),
         .price = 3000,
@@ -15323,7 +15321,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BRAVE_BIRD,
     },
 
-    [ITEM_TM247] =
+    [ITEM_TM_EARTH_POWER] =
     {
         .name = _("TM247"),
         .price = 3000,
@@ -15335,7 +15333,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_EARTH_POWER,
     },
 
-    [ITEM_TM248] =
+    [ITEM_TM_NASTY_PLOT] =
     {
         .name = _("TM248"),
         .price = 3000,
@@ -15347,7 +15345,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_NASTY_PLOT,
     },
 
-    [ITEM_TM249] =
+    [ITEM_TM_ZEN_HEADBUTT] =
     {
         .name = _("TM249"),
         .price = 3000,
@@ -15359,7 +15357,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ZEN_HEADBUTT,
     },
 
-    [ITEM_TM250] =
+    [ITEM_TM_LEAF_STORM] =
     {
         .name = _("TM250"),
         .price = 3000,
@@ -15371,7 +15369,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LEAF_STORM,
     },
 
-    [ITEM_TM251] =
+    [ITEM_TM_POWER_WHIP] =
     {
         .name = _("TM251"),
         .price = 3000,
@@ -15383,7 +15381,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_POWER_WHIP,
     },
 
-    [ITEM_TM252] =
+    [ITEM_TM_GUNK_SHOT] =
     {
         .name = _("TM252"),
         .price = 3000,
@@ -15395,7 +15393,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GUNK_SHOT,
     },
 
-    [ITEM_TM253] =
+    [ITEM_TM_IRON_HEAD] =
     {
         .name = _("TM253"),
         .price = 3000,
@@ -15407,7 +15405,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_IRON_HEAD,
     },
 
-    [ITEM_TM254] =
+    [ITEM_TM_HEAVY_SLAM] =
     {
         .name = _("TM254"),
         .price = 3000,
@@ -15419,7 +15417,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HEAVY_SLAM,
     },
 
-    [ITEM_TM255] =
+    [ITEM_TM_ELECTRO_BALL] =
     {
         .name = _("TM255"),
         .price = 3000,
@@ -15431,7 +15429,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ELECTRO_BALL,
     },
 
-    [ITEM_TM256] =
+    [ITEM_TM_FOUL_PLAY] =
     {
         .name = _("TM256"),
         .price = 3000,
@@ -15443,7 +15441,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FOUL_PLAY,
     },
 
-    [ITEM_TM257] =
+    [ITEM_TM_STORED_POWER] =
     {
         .name = _("TM257"),
         .price = 3000,
@@ -15455,7 +15453,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_STORED_POWER,
     },
 
-    [ITEM_TM258] =
+    [ITEM_TM_HEAT_CRASH] =
     {
         .name = _("TM258"),
         .price = 3000,
@@ -15467,7 +15465,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HEAT_CRASH,
     },
 
-    [ITEM_TM259] =
+    [ITEM_TM_HURRICANE] =
     {
         .name = _("TM259"),
         .price = 3000,
@@ -15479,7 +15477,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HURRICANE,
     },
 
-    [ITEM_TM260] =
+    [ITEM_TM_WAKE_UP_SLAP] =
     {
         .name = _("TM260"),
         .price = 3000,
@@ -15491,7 +15489,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WAKE_UP_SLAP,
     },
 
-    [ITEM_TM261] =
+    [ITEM_TM_VENOM_DRENCH] =
     {
         .name = _("TM261"),
         .price = 3000,
@@ -15503,7 +15501,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_VENOM_DRENCH,
     },
 
-    [ITEM_TM262] =
+    [ITEM_TM_DARKEST_LARIAT] =
     {
         .name = _("TM262"),
         .price = 3000,
@@ -15515,7 +15513,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DARKEST_LARIAT,
     },
 
-    [ITEM_TM263] =
+    [ITEM_TM_HIGH_HORSEPOWER] =
     {
         .name = _("TM263"),
         .price = 3000,
@@ -15527,7 +15525,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HIGH_HORSEPOWER,
     },
 
-    [ITEM_TM264] =
+    [ITEM_TM_THROAT_CHOP] =
     {
         .name = _("TM264"),
         .price = 3000,
@@ -15539,7 +15537,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_THROAT_CHOP,
     },
 
-    [ITEM_TM265] =
+    [ITEM_TM_POLLEN_PUFF] =
     {
         .name = _("TM265"),
         .price = 3000,
@@ -15551,7 +15549,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_POLLEN_PUFF,
     },
 
-    [ITEM_TM266] =
+    [ITEM_TM_PSYCHIC_FANGS] =
     {
         .name = _("TM266"),
         .price = 3000,
@@ -15563,7 +15561,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PSYCHIC_FANGS,
     },
 
-    [ITEM_TM267] =
+    [ITEM_TM_LIQUIDATION] =
     {
         .name = _("TM267"),
         .price = 3000,
@@ -15575,7 +15573,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LIQUIDATION,
     },
 
-    [ITEM_TM268] =
+    [ITEM_TM_BODY_PRESS] =
     {
         .name = _("TM268"),
         .price = 3000,
@@ -15587,7 +15585,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BODY_PRESS,
     },
 
-    [ITEM_TM269] =
+    [ITEM_TM_ACID_SPRAY] =
     {
         .name = _("TM269"),
         .price = 3000,
@@ -15599,7 +15597,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ACID_SPRAY,
     },
 
-    [ITEM_TM270] =
+    [ITEM_TM_PSYBEAM] =
     {
         .name = _("TM270"),
         .price = 3000,
@@ -15611,7 +15609,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PSYBEAM,
     },
 
-    [ITEM_TM271] =
+    [ITEM_TM_CONFUSE_RAY] =
     {
         .name = _("TM271"),
         .price = 3000,
@@ -15623,7 +15621,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CONFUSE_RAY,
     },
 
-    [ITEM_TM272] =
+    [ITEM_TM_DISARMING_VOICE] =
     {
         .name = _("TM272"),
         .price = 3000,
@@ -15635,7 +15633,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DISARMING_VOICE,
     },
 
-    [ITEM_TM273] =
+    [ITEM_TM_TRAILBLAZE] =
     {
         .name = _("TM273"),
         .price = 3000,
@@ -15647,7 +15645,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TRAILBLAZE,
     },
 
-    [ITEM_TM274] =
+    [ITEM_TM_POUNCE] =
     {
         .name = _("TM274"),
         .price = 3000,
@@ -15659,7 +15657,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_POUNCE,
     },
 
-    [ITEM_TM275] =
+    [ITEM_TM_CHILLING_WATER] =
     {
         .name = _("TM275"),
         .price = 3000,
@@ -15671,7 +15669,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CHILLING_WATER,
     },
 
-    [ITEM_TM276] =
+    [ITEM_TM_POISON_TAIL] =
     {
         .name = _("TM276"),
         .price = 3000,
@@ -15683,7 +15681,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_POISON_TAIL,
     },
 
-    [ITEM_TM277] =
+    [ITEM_TM_METAL_CLAW] =
     {
         .name = _("TM277"),
         .price = 3000,
@@ -15695,7 +15693,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_METAL_CLAW,
     },
 
-    [ITEM_TM278] =
+    [ITEM_TM_AIR_CUTTER] =
     {
         .name = _("TM278"),
         .price = 3000,
@@ -15707,7 +15705,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_AIR_CUTTER,
     },
 
-    [ITEM_TM279] =
+    [ITEM_TM_DUAL_CHOP] =
     {
         .name = _("TM279"),
         .price = 3000,
@@ -15719,7 +15717,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DUAL_CHOP,
     },
 
-    [ITEM_TM280] =
+    [ITEM_TM_SNOWSCAPE] =
     {
         .name = _("TM280"),
         .price = 3000,
@@ -15731,7 +15729,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SNOWSCAPE,
     },
 
-    [ITEM_TM281] =
+    [ITEM_TM_ICE_SPINNER] =
     {
         .name = _("TM281"),
         .price = 3000,
@@ -15743,7 +15741,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ICE_SPINNER,
     },
 
-    [ITEM_TM282] =
+    [ITEM_TM_FIRE_PLEDGE] =
     {
         .name = _("TM282"),
         .price = 3000,
@@ -15755,7 +15753,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FIRE_PLEDGE,
     },
 
-    [ITEM_TM283] =
+    [ITEM_TM_WATER_PLEDGE] =
     {
         .name = _("TM283"),
         .price = 3000,
@@ -15767,7 +15765,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WATER_PLEDGE,
     },
 
-    [ITEM_TM284] =
+    [ITEM_TM_GRASS_PLEDGE] =
     {
         .name = _("TM284"),
         .price = 3000,
@@ -15779,7 +15777,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GRASS_PLEDGE,
     },
 
-    [ITEM_TM285] =
+    [ITEM_TM_BLAST_BURN] =
     {
         .name = _("TM285"),
         .price = 3000,
@@ -15791,7 +15789,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BLAST_BURN,
     },
 
-    [ITEM_TM286] =
+    [ITEM_TM_HYDRO_CANNON] =
     {
         .name = _("TM286"),
         .price = 3000,
@@ -15803,7 +15801,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HYDRO_CANNON,
     },
 
-    [ITEM_TM287] =
+    [ITEM_TM_FRENZY_PLANT] =
     {
         .name = _("TM287"),
         .price = 3000,
@@ -15815,7 +15813,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FRENZY_PLANT,
     },
 
-    [ITEM_TM288] =
+    [ITEM_TM_DRACO_METEOR] =
     {
         .name = _("TM288"),
         .price = 3000,
@@ -15827,7 +15825,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DRACO_METEOR,
     },
 
-    [ITEM_TM289] =
+    [ITEM_TM_STEEL_BEAM] =
     {
         .name = _("TM289"),
         .price = 3000,
@@ -15839,7 +15837,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_STEEL_BEAM,
     },
 
-    [ITEM_TM290] =
+    [ITEM_TM_TERA_BLAST] =
     {
         .name = _("TM290"),
         .price = 3000,
@@ -15851,7 +15849,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TERA_BLAST,
     },
 
-    [ITEM_TM291] =
+    [ITEM_TM_CHARGE] =
     {
         .name = _("TM291"),
         .price = 3000,
@@ -15863,7 +15861,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_CHARGE,
     },
 
-    [ITEM_TM292] =
+    [ITEM_TM_EXTREME_SPEED] =
     {
         .name = _("TM292"),
         .price = 3000,
@@ -15875,7 +15873,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_EXTREME_SPEED,
     },
 
-    [ITEM_TM293] =
+    [ITEM_TM_GRAVITY] =
     {
         .name = _("TM293"),
         .price = 3000,
@@ -15887,7 +15885,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GRAVITY,
     },
 
-    [ITEM_TM294] =
+    [ITEM_TM_KNOCK_OFF] =
     {
         .name = _("TM294"),
         .price = 3000,
@@ -15899,7 +15897,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_KNOCK_OFF,
     },
 
-    [ITEM_TM295] =
+    [ITEM_TM_BUG_BITE] =
     {
         .name = _("TM295"),
         .price = 3000,
@@ -15911,7 +15909,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BUG_BITE,
     },
 
-    [ITEM_TM296] =
+    [ITEM_TM_SUPER_FANG] =
     {
         .name = _("TM296"),
         .price = 3000,
@@ -15923,7 +15921,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SUPER_FANG,
     },
 
-    [ITEM_TM297] =
+    [ITEM_TM_VACUUM_WAVE] =
     {
         .name = _("TM297"),
         .price = 3000,
@@ -15935,7 +15933,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_VACUUM_WAVE,
     },
 
-    [ITEM_TM298] =
+    [ITEM_TM_LUNGE] =
     {
         .name = _("TM298"),
         .price = 3000,
@@ -15947,7 +15945,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LUNGE,
     },
 
-    [ITEM_TM299] =
+    [ITEM_TM_SOLAR_BLADE] =
     {
         .name = _("TM299"),
         .price = 3000,
@@ -15959,7 +15957,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SOLAR_BLADE,
     },
 
-    [ITEM_TM300] =
+    [ITEM_TM_UPROAR] =
     {
         .name = _("TM300"),
         .price = 3000,
@@ -15971,7 +15969,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_UPROAR,
     },
 
-    [ITEM_TM301] =
+    [ITEM_TM_GRASSY_GLIDE] =
     {
         .name = _("TM301"),
         .price = 3000,
@@ -15983,7 +15981,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GRASSY_GLIDE,
     },
 
-    [ITEM_TM302] =
+    [ITEM_TM_BURNING_JEALOUSY] =
     {
         .name = _("TM302"),
         .price = 3000,
@@ -15995,7 +15993,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BURNING_JEALOUSY,
     },
 
-    [ITEM_TM303] =
+    [ITEM_TM_FLIP_TURN] =
     {
         .name = _("TM303"),
         .price = 3000,
@@ -16007,7 +16005,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FLIP_TURN,
     },
 
-    [ITEM_TM304] =
+    [ITEM_TM_DUAL_WINGBEAT] =
     {
         .name = _("TM304"),
         .price = 3000,
@@ -16019,7 +16017,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DUAL_WINGBEAT,
     },
 
-    [ITEM_TM305] =
+    [ITEM_TM_POLTERGEIST] =
     {
         .name = _("TM305"),
         .price = 3000,
@@ -16031,7 +16029,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_POLTERGEIST,
     },
 
-    [ITEM_TM306] =
+    [ITEM_TM_LASH_OUT] =
     {
         .name = _("TM306"),
         .price = 3000,
@@ -16043,7 +16041,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LASH_OUT,
     },
 
-    [ITEM_TM307] =
+    [ITEM_TM_SCALE_SHOT] =
     {
         .name = _("TM307"),
         .price = 3000,
@@ -16055,7 +16053,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SCALE_SHOT,
     },
 
-    [ITEM_TM308] =
+    [ITEM_TM_MISTY_EXPLOSION] =
     {
         .name = _("TM308"),
         .price = 3000,
@@ -16067,7 +16065,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_MISTY_EXPLOSION,
     },
 
-    [ITEM_TM309] =
+    [ITEM_TM_PAIN_SPLIT] =
     {
         .name = _("TM309"),
         .price = 3000,
@@ -16079,7 +16077,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PAIN_SPLIT,
     },
 
-    [ITEM_TM310] =
+    [ITEM_TM_ENDEAVOR] =
     {
         .name = _("TM310"),
         .price = 3000,
@@ -16091,7 +16089,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ENDEAVOR,
     },
 
-    [ITEM_TM311] =
+    [ITEM_TM_PETAL_BLIZZARD] =
     {
         .name = _("TM311"),
         .price = 3000,
@@ -16103,7 +16101,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PETAL_BLIZZARD,
     },
 
-    [ITEM_TM312] =
+    [ITEM_TM_TEMPER_FLARE] =
     {
         .name = _("TM312"),
         .price = 3000,
@@ -16115,7 +16113,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TEMPER_FLARE,
     },
 
-    [ITEM_TM313] =
+    [ITEM_TM_SUPERCELL_SLAM] =
     {
         .name = _("TM313"),
         .price = 3000,
@@ -16127,7 +16125,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SUPERCELL_SLAM,
     },
 
-    [ITEM_TM314] =
+    [ITEM_TM_TRIPLE_AXEL] =
     {
         .name = _("TM314"),
         .price = 3000,
@@ -16139,7 +16137,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TRIPLE_AXEL,
     },
 
-    [ITEM_TM315] =
+    [ITEM_TM_COACHING] =
     {
         .name = _("TM315"),
         .price = 3000,
@@ -16151,7 +16149,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_COACHING,
     },
 
-    [ITEM_TM316] =
+    [ITEM_TM_SCORCHING_SANDS] =
     {
         .name = _("TM316"),
         .price = 3000,
@@ -16163,7 +16161,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SCORCHING_SANDS,
     },
 
-    [ITEM_TM317] =
+    [ITEM_TM_FEATHER_DANCE] =
     {
         .name = _("TM317"),
         .price = 3000,
@@ -16175,7 +16173,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FEATHER_DANCE,
     },
 
-    [ITEM_TM318] =
+    [ITEM_TM_EXPANDING_FORCE] =
     {
         .name = _("TM318"),
         .price = 3000,
@@ -16187,7 +16185,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_EXPANDING_FORCE,
     },
 
-    [ITEM_TM319] =
+    [ITEM_TM_RISING_VOLTAGE] =
     {
         .name = _("TM319"),
         .price = 3000,
@@ -16199,7 +16197,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_RISING_VOLTAGE,
     },
 
-    [ITEM_TM320] =
+    [ITEM_TM_SKITTER_SMACK] =
     {
         .name = _("TM320"),
         .price = 3000,
@@ -16211,7 +16209,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SKITTER_SMACK,
     },
 
-    [ITEM_TM321] =
+    [ITEM_TM_METEOR_BEAM] =
     {
         .name = _("TM321"),
         .price = 3000,
@@ -16223,7 +16221,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_METEOR_BEAM,
     },
 
-    [ITEM_TM322] =
+    [ITEM_TM_METAL_SOUND] =
     {
         .name = _("TM322"),
         .price = 3000,
@@ -16235,7 +16233,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_METAL_SOUND,
     },
 
-    [ITEM_TM323] =
+    [ITEM_TM_HARD_PRESS] =
     {
         .name = _("TM323"),
         .price = 3000,
@@ -16247,7 +16245,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HARD_PRESS,
     },
 
-    [ITEM_TM324] =
+    [ITEM_TM_DRAGON_CHEER] =
     {
         .name = _("TM324"),
         .price = 3000,
@@ -16259,7 +16257,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DRAGON_CHEER,
     },
 
-    [ITEM_TM325] =
+    [ITEM_TM_ALLURING_VOICE] =
     {
         .name = _("TM325"),
         .price = 3000,
@@ -16271,7 +16269,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ALLURING_VOICE,
     },
 
-    [ITEM_TM326] =
+    [ITEM_TM_PSYCHIC_NOISE] =
     {
         .name = _("TM326"),
         .price = 3000,
@@ -16283,7 +16281,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PSYCHIC_NOISE,
     },
 
-    [ITEM_TM327] =
+    [ITEM_TMUPPER_HAND] =
     {
         .name = _("TM327"),
         .price = 3000,
@@ -16295,7 +16293,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_UPPER_HAND,
     },
 
-    [ITEM_TM328] =
+    [ITEM_TM_SHEER_COLD] =
     {
         .name = _("TM328"),
         .price = 3000,
@@ -16307,7 +16305,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SHEER_COLD,
     },
 
-    [ITEM_TM329] =
+    [ITEM_TM_GUILLOTINE] =
     {
         .name = _("TM329"),
         .price = 3000,
@@ -16319,7 +16317,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_GUILLOTINE,
     },
 
-    [ITEM_TM330] =
+    [ITEM_TM_SLASH] =
     {
         .name = _("TM330"),
         .price = 3000,
@@ -16331,7 +16329,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SLASH,
     },
 
-    [ITEM_TM331] =
+    [ITEM_TM_BULLET_PUNCH] =
     {
         .name = _("TM331"),
         .price = 3000,
@@ -16343,7 +16341,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BULLET_PUNCH,
     },
 
-    [ITEM_TM332] =
+    [ITEM_TM_SUCKER_PUNCH] =
     {
         .name = _("TM332"),
         .price = 3000,
@@ -16355,7 +16353,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SUCKER_PUNCH,
     },
 
-    [ITEM_TM333] =
+    [ITEM_TM_FLAME_BURST] =
     {
         .name = _("TM333"),
         .price = 3000,
@@ -16367,7 +16365,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FLAME_BURST,
     },
 
-    [ITEM_TM334] =
+    [ITEM_TM_AQUA_CUTTER] =
     {
         .name = _("TM334"),
         .price = 3000,
@@ -16379,7 +16377,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_AQUA_CUTTER,
     },
 
-    [ITEM_TM335] =
+    [ITEM_TM_WAVE_CRASH] =
     {
         .name = _("TM335"),
         .price = 3000,
@@ -16391,7 +16389,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WAVE_CRASH,
     },
 
-    [ITEM_TM336] =
+    [ITEM_TM_LAST_RESORT] =
     {
         .name = _("TM336"),
         .price = 3000,
@@ -16403,7 +16401,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_LAST_RESORT,
     },
 
-    [ITEM_TM337] =
+    [ITEM_TM_ROLLING_KICK] =
     {
         .name = _("TM337"),
         .price = 3000,
@@ -16415,7 +16413,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ROLLING_KICK,
     },
 
-    [ITEM_TM338] =
+    [ITEM_TM_BOOMBURST] =
     {
         .name = _("TM338"),
         .price = 3000,
@@ -16427,7 +16425,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BOOMBURST,
     },
 
-    [ITEM_TM339] =
+    [ITEM_TM_ICICLE_CRASH] =
     {
         .name = _("TM339"),
         .price = 3000,
@@ -16439,7 +16437,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ICICLE_CRASH,
     },
 
-    [ITEM_TM340] =
+    [ITEM_TM_TAILWIND] =
     {
         .name = _("TM340"),
         .price = 3000,
@@ -16451,7 +16449,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_TAILWIND,
     },
 
-    [ITEM_TM341] =
+    [ITEM_TM_STORM_THROW] =
     {
         .name = _("TM341"),
         .price = 3000,
@@ -16463,7 +16461,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_STORM_THROW,
     },
 
-    [ITEM_TM342] =
+    [ITEM_TM_SKY_UPPERCUT] =
     {
         .name = _("TM342"),
         .price = 3000,
@@ -16475,7 +16473,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SKY_UPPERCUT,
     },
 
-    [ITEM_TM343] =
+    [ITEM_TM_QUICK_GUARD] =
     {
         .name = _("TM343"),
         .price = 3000,
@@ -16487,7 +16485,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_QUICK_GUARD,
     },
 
-    [ITEM_TM344] =
+    [ITEM_TM_WIDE_GUARD] =
     {
         .name = _("TM344"),
         .price = 3000,
@@ -16499,7 +16497,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WIDE_GUARD,
     },
 
-    [ITEM_TM345] =
+    [ITEM_TM_PURSUIT] =
     {
         .name = _("TM345"),
         .price = 3000,
@@ -16511,7 +16509,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_PURSUIT,
     },
 
-    [ITEM_TM346] =
+    [ITEM_TM_FORCE_PALM] =
     {
         .name = _("TM346"),
         .price = 3000,
@@ -16523,7 +16521,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_FORCE_PALM,
     },
 
-    [ITEM_TM347] =
+    [ITEM_TM_BELLY_DRUM] =
     {
         .name = _("TM347"),
         .price = 3000,
@@ -16535,7 +16533,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_BELLY_DRUM,
     },
 
-    [ITEM_TM348] =
+    [ITEM_TM_SHADOW_PUNCH] =
     {
         .name = _("TM348"),
         .price = 3000,
@@ -16547,7 +16545,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_SHADOW_PUNCH,
     },
 
-    [ITEM_TM349] =
+    [ITEM_TM_MUD_BOMB] =
     {
         .name = _("TM349"),
         .price = 3000,
@@ -16559,7 +16557,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_MUD_BOMB,
     },
 
-    [ITEM_TM350] =
+    [ITEM_TM_HEADLONG_RUSH] =
     {
         .name = _("TM350"),
         .price = 3000,
@@ -16571,7 +16569,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HEADLONG_RUSH,
     },
 
-    [ITEM_TM351] =
+    [ITEM_TM_HAMMER_ARM] =
     {
         .name = _("TM351"),
         .price = 3000,
@@ -16583,7 +16581,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_HAMMER_ARM,
     },
 
-    [ITEM_TM352] =
+    [ITEM_TM_DRAGON_HAMMER] =
     {
         .name = _("TM352"),
         .price = 3000,
@@ -16595,7 +16593,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_DRAGON_HAMMER,
     },
 
-    [ITEM_TM353] =
+    [ITEM_TM_ICE_HAMMER] =
     {
         .name = _("TM353"),
         .price = 3000,
@@ -16607,7 +16605,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_ICE_HAMMER,
     },
 
-    [ITEM_TM354] =
+    [ITEM_TM_WOOD_HAMMER] =
     {
         .name = _("TM354"),
         .price = 3000,
@@ -16619,7 +16617,7 @@ const struct Item gItemsInfo[] =
         .secondaryId = MOVE_WOOD_HAMMER,
     },
 
-    [ITEM_TM355] =
+    [ITEM_TM_METEOR_MASH] =
     {
         .name = _("TM355"),
         .price = 3000,
@@ -16629,8 +16627,6 @@ const struct Item gItemsInfo[] =
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
         .secondaryId = MOVE_METEOR_MASH,
-=======
->>>>>>> UseToPullUpdate
     },
 
     [ITEM_HM_CUT] =
@@ -17200,11 +17196,7 @@ const struct Item gItemsInfo[] =
 
     [ITEM_POKEMON_BOX_LINK] =
     {
-<<<<<<< HEAD
-        .name = _("PKMN Box Link"),
-=======
         .name = ITEM_NAME("{PKMN} Box Link"),
->>>>>>> UseToPullUpdate
         .price = 0,
         .description = COMPOUND_STRING(
             "This device grants\n"
@@ -18933,14 +18925,6 @@ const struct Item gItemsInfo[] =
             "Sharply raises\n"
             "offense & defense\n"
             "during one battle."),
-<<<<<<< HEAD
-=======
-        #else
-            "Raises offense\n"
-            "and defense during\n"
-            "one battle."),
-        #endif
->>>>>>> UseToPullUpdate
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -19004,11 +18988,7 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_PokeshiDoll,
         .iconPalette = gItemIconPalette_PokeshiDoll,
     },
-<<<<<<< HEAD
-};
-=======
 };
 
 #undef ITEM_NAME
 #undef ITEM_PLURAL_NAME
->>>>>>> UseToPullUpdate

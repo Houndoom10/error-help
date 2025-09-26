@@ -1700,7 +1700,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -1928,7 +1928,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -2091,7 +2091,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -2236,7 +2236,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -2382,7 +2382,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -2528,7 +2528,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -2691,7 +2691,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -2850,7 +2850,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
 
@@ -3020,7 +3020,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -3177,7 +3177,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -3325,7 +3325,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -3496,7 +3496,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -3687,7 +3687,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -3890,7 +3890,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -4096,7 +4096,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -4318,7 +4318,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -4519,7 +4519,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -4720,7 +4720,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -4922,7 +4922,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -5153,7 +5153,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -5344,7 +5344,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -5489,7 +5489,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_HORN_DRILL",
       "MOVE_BODY_SLAM",
@@ -5657,7 +5657,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -5865,7 +5865,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -6011,7 +6011,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_HORN_DRILL",
       "MOVE_BODY_SLAM",
@@ -6185,7 +6185,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -6445,7 +6445,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -6714,7 +6714,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -7776,7 +7776,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -8035,7 +8035,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -8252,7 +8252,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -8410,7 +8410,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -9035,7 +9035,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -9185,7 +9185,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -9338,7 +9338,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -9506,7 +9506,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -9676,7 +9676,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -9847,7 +9847,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -10013,7 +10013,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -10193,7 +10193,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -10377,7 +10377,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -10582,7 +10582,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -10775,7 +10775,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -10986,7 +10986,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -11184,7 +11184,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -11379,7 +11379,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -11590,7 +11590,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -11809,7 +11809,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -11912,14 +11912,7 @@
       "MOVE_CURSE",
       "MOVE_ENCORE",
       "MOVE_NIGHT_SLASH",
-<<<<<<< HEAD
       "MOVE_SPITE"
-=======
-      "MOVE_REVENGE",
-      "MOVE_REVERSAL",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SMELLING_SALTS"
->>>>>>> UseToPullUpdate
     ],
     "TutorMoves": []
   },
@@ -12041,7 +12034,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -12154,14 +12147,7 @@
       "MOVE_CURSE",
       "MOVE_ENCORE",
       "MOVE_NIGHT_SLASH",
-<<<<<<< HEAD
       "MOVE_SPITE"
-=======
-      "MOVE_REVENGE",
-      "MOVE_REVERSAL",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SMELLING_SALTS"
->>>>>>> UseToPullUpdate
     ],
     "TutorMoves": []
   },
@@ -12270,7 +12256,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -12466,7 +12452,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -12657,7 +12643,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -12862,7 +12848,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -13038,7 +13024,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -13194,7 +13180,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -13392,7 +13378,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -13545,7 +13531,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -13746,7 +13732,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -13946,7 +13932,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -14140,7 +14126,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -14172,29 +14158,6 @@
 
       "MOVE_SWAGGER",
       "MOVE_SLEEP_TALK",
-<<<<<<< HEAD
-=======
-      "MOVE_SUBSTITUTE",
-      "MOVE_ROCK_SMASH",
-      "MOVE_POWER_UP_PUNCH",
-      "MOVE_CONFIDE",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [
-      "MOVE_BULLET_PUNCH",
-      "MOVE_CLOSE_COMBAT",
-      "MOVE_COUNTER",
-      "MOVE_ENCORE",
-      "MOVE_FIRE_PUNCH",
-      "MOVE_HEAVY_SLAM",
-      "MOVE_ICE_PUNCH",
-      "MOVE_KNOCK_OFF",
-      "MOVE_MEDITATE",
-      "MOVE_POWER_TRICK",
-      "MOVE_QUICK_GUARD",
-      "MOVE_ROLLING_KICK",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_THUNDER_PUNCH",
       "MOVE_DETECT",
       "MOVE_FIRE_PUNCH",
@@ -14351,7 +14314,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -14383,29 +14346,6 @@
 
       "MOVE_SWAGGER",
       "MOVE_SLEEP_TALK",
-<<<<<<< HEAD
-=======
-      "MOVE_SUBSTITUTE",
-      "MOVE_ROCK_SMASH",
-      "MOVE_POWER_UP_PUNCH",
-      "MOVE_CONFIDE",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [
-      "MOVE_BULLET_PUNCH",
-      "MOVE_CLOSE_COMBAT",
-      "MOVE_COUNTER",
-      "MOVE_ENCORE",
-      "MOVE_FIRE_PUNCH",
-      "MOVE_HEAVY_SLAM",
-      "MOVE_ICE_PUNCH",
-      "MOVE_KNOCK_OFF",
-      "MOVE_MEDITATE",
-      "MOVE_POWER_TRICK",
-      "MOVE_QUICK_GUARD",
-      "MOVE_ROLLING_KICK",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_THUNDER_PUNCH",
       "MOVE_DETECT",
       "MOVE_FIRE_PUNCH",
@@ -14581,7 +14521,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -14613,29 +14553,6 @@
 
       "MOVE_SWAGGER",
       "MOVE_SLEEP_TALK",
-<<<<<<< HEAD
-=======
-      "MOVE_SUBSTITUTE",
-      "MOVE_ROCK_SMASH",
-      "MOVE_POWER_UP_PUNCH",
-      "MOVE_CONFIDE",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [
-      "MOVE_BULLET_PUNCH",
-      "MOVE_CLOSE_COMBAT",
-      "MOVE_COUNTER",
-      "MOVE_ENCORE",
-      "MOVE_FIRE_PUNCH",
-      "MOVE_HEAVY_SLAM",
-      "MOVE_ICE_PUNCH",
-      "MOVE_KNOCK_OFF",
-      "MOVE_MEDITATE",
-      "MOVE_POWER_TRICK",
-      "MOVE_QUICK_GUARD",
-      "MOVE_ROLLING_KICK",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_THUNDER_PUNCH",
       "MOVE_DETECT",
       "MOVE_FIRE_PUNCH",
@@ -14793,7 +14710,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -14950,7 +14867,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -15138,7 +15055,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -15318,7 +15235,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BUBBLE_BEAM",
 
@@ -15507,7 +15424,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BUBBLE_BEAM",
 
@@ -18614,7 +18531,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -18933,7 +18850,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -19101,7 +19018,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -19276,7 +19193,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_HORN_DRILL",
       "MOVE_BODY_SLAM",
 
@@ -19461,7 +19378,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_HORN_DRILL",
       "MOVE_BODY_SLAM",
 
@@ -19639,7 +19556,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
       "MOVE_MEGA_DRAIN",
@@ -19831,7 +19748,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -20021,7 +19938,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -20221,7 +20138,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -20764,7 +20681,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -20947,7 +20864,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -21146,7 +21063,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -21550,7 +21467,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -21760,7 +21677,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -21958,7 +21875,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -22126,7 +22043,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -22305,7 +22222,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -22469,7 +22386,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -22634,7 +22551,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -22810,7 +22727,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -22980,7 +22897,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SWORDS_DANCE",
 
@@ -23162,7 +23079,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -23351,7 +23268,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -23533,7 +23450,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -23707,7 +23624,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -23901,7 +23818,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -24117,7 +24034,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -24324,7 +24241,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -24518,7 +24435,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -24595,27 +24512,9 @@
       "MOVE_HAMMER_ARM",
       "MOVE_CUT",
       "MOVE_SURF",
-<<<<<<< HEAD
       "MOVE_STRENGTH",
       "MOVE_ROCK_SMASH"
       
-=======
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [
-      "MOVE_AMNESIA",
-      "MOVE_BELCH",
-      "MOVE_BELLY_DRUM",
-      "MOVE_BODY_SLAM",
-      "MOVE_CURSE",
-      "MOVE_HAMMER_ARM",
-      "MOVE_MAGNITUDE",
-      "MOVE_MUDDY_WATER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SMELLING_SALTS",
-      "MOVE_SNORE",
-      "MOVE_ZEN_HEADBUTT"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [],
     "TutorMoves": []
@@ -24713,7 +24612,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -24886,7 +24785,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_BODY_SLAM",
 
@@ -25071,7 +24970,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_BODY_SLAM",
 
@@ -25240,7 +25139,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_HORN_DRILL",
       "MOVE_BODY_SLAM",
@@ -25431,7 +25330,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -25671,7 +25570,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -25885,7 +25784,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -26050,7 +25949,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -27264,7 +27163,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -27501,7 +27400,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -27700,7 +27599,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -27907,7 +27806,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -28098,7 +27997,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -28285,7 +28184,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -28467,7 +28366,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -28643,7 +28542,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
       "MOVE_HORN_DRILL",
@@ -28815,7 +28714,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
       "MOVE_HORN_DRILL",
@@ -28984,7 +28883,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -29160,7 +29059,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
       "MOVE_HORN_DRILL",
@@ -30441,7 +30340,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -30596,7 +30495,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -30752,7 +30651,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_HORN_DRILL",
       "MOVE_BODY_SLAM",
 
@@ -30910,7 +30809,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -31079,7 +30978,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -31284,7 +31183,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -32568,7 +32467,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_OVERHEAT",
       "MOVE_RAZOR_WIND",
@@ -33575,7 +33474,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
@@ -35229,7 +35128,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -35417,7 +35316,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -35614,7 +35513,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -35815,7 +35714,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -36014,7 +35913,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -36210,7 +36109,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
@@ -36396,7 +36295,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
@@ -36568,7 +36467,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -36722,7 +36621,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -36906,7 +36805,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -37104,7 +37003,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -37293,7 +37192,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -38669,7 +38568,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
@@ -38859,7 +38758,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
@@ -40158,7 +40057,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -40366,7 +40265,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -40574,7 +40473,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -40758,7 +40657,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -40943,7 +40842,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -41107,7 +41006,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -41634,7 +41533,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -42172,7 +42071,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -42564,7 +42463,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
@@ -42742,7 +42641,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -43396,7 +43295,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -43637,7 +43536,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -44258,7 +44157,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
       "MOVE_HORN_DRILL",
@@ -44461,7 +44360,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -44893,7 +44792,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -44979,11 +44878,6 @@
     "EggMoves": [
       "MOVE_COUNTER",
       "MOVE_MIMIC",
-<<<<<<< HEAD
-=======
-      "MOVE_PRESENT",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_SNORE",
       "MOVE_PRESENT",
       "MOVE_RETALIATE"
@@ -45116,7 +45010,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -45188,7 +45082,6 @@
       "MOVE_THUNDER_FANG",
       "MOVE_FIRE_FANG",
       "MOVE_ICE_FANG",
-<<<<<<< HEAD
       "MOVE_BRUTAL_SWING",
       "MOVE_STOMPING_TANTRUM",
       "MOVE_LOW_KICK",
@@ -45215,14 +45108,6 @@
       "MOVE_STRENGTH",
       "MOVE_ROCK_SMASH"
       
-=======
-      "MOVE_METRONOME",
-      "MOVE_MIMIC",
-      "MOVE_PRESENT",
-      "MOVE_SMELLING_SALTS",
-      "MOVE_SNORE",
-      "MOVE_THUNDER_FANG"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [],
     "TutorMoves": []
@@ -45723,7 +45608,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -46097,7 +45982,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -46298,7 +46183,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -46504,7 +46389,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -46698,7 +46583,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -46896,7 +46781,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -48163,7 +48048,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -48331,7 +48216,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -48440,7 +48325,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
@@ -48807,7 +48692,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -48998,7 +48883,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_BODY_SLAM",
@@ -49184,7 +49069,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_SWORDS_DANCE",
@@ -49530,7 +49415,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -49702,7 +49587,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_WHIRLWIND",
       "MOVE_BODY_SLAM",
@@ -49905,7 +49790,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -50077,7 +49962,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -50266,7 +50151,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -50455,7 +50340,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -50639,7 +50524,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -50802,7 +50687,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -50973,7 +50858,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -51356,7 +51241,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -53247,7 +53132,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -53443,7 +53328,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -53648,7 +53533,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -53905,17 +53790,10 @@
       "MOVE_SLASH",
       "MOVE_FLAME_BURST",
       "MOVE_LAST_RESORT",
-<<<<<<< HEAD
       "MOVE_QUICK_GUARD",
       "MOVE_CUT",
       "MOVE_STRENGTH",
       "MOVE_ROCK_SMASH"
-=======
-      "MOVE_LOW_KICK",
-      "MOVE_NIGHT_SLASH",
-      "MOVE_REVERSAL",
-      "MOVE_SMELLING_SALTS"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [
       "MOVE_PECK",
@@ -54029,7 +53907,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -54113,7 +53991,6 @@
       "MOVE_SLASH",
       "MOVE_FLAME_BURST",
       "MOVE_LAST_RESORT",
-<<<<<<< HEAD
       "MOVE_ROLLING_KICK",
       "MOVE_SKY_UPPERCUT",
       "MOVE_QUICK_GUARD",
@@ -54121,12 +53998,6 @@
       "MOVE_STRENGTH",
       "MOVE_ROCK_SMASH"
 
-=======
-      "MOVE_LOW_KICK",
-      "MOVE_NIGHT_SLASH",
-      "MOVE_REVERSAL",
-      "MOVE_SMELLING_SALTS"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [],
     "TutorMoves": []
@@ -54241,7 +54112,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -54340,7 +54211,6 @@
       "MOVE_SLASH",
       "MOVE_FLAME_BURST",
       "MOVE_LAST_RESORT",
-<<<<<<< HEAD
       "MOVE_ROLLING_KICK",
       "MOVE_STORM_THROW",
       "MOVE_SKY_UPPERCUT",
@@ -54350,12 +54220,6 @@
       "MOVE_STRENGTH",
       "MOVE_ROCK_SMASH"
 
-=======
-      "MOVE_LOW_KICK",
-      "MOVE_NIGHT_SLASH",
-      "MOVE_REVERSAL",
-      "MOVE_SMELLING_SALTS"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [],
     "TutorMoves": []
@@ -55033,7 +54897,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -55209,7 +55073,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -55381,7 +55245,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -55559,7 +55423,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -55736,7 +55600,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
 
@@ -55924,7 +55788,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
 
@@ -56168,7 +56032,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_WHIRLWIND",
 
       "MOVE_TAKE_DOWN",
@@ -56359,7 +56223,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_WHIRLWIND",
 
       "MOVE_TAKE_DOWN",
@@ -56503,7 +56367,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -56666,7 +56530,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -56886,7 +56750,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -57235,7 +57099,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -57468,7 +57332,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
       "MOVE_WHIRLWIND",
@@ -57670,7 +57534,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -57817,7 +57681,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -57972,7 +57836,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
 
@@ -58156,7 +58020,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -58354,7 +58218,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -58560,7 +58424,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -58779,7 +58643,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -58959,7 +58823,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -59116,7 +58980,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
 
@@ -59622,7 +59486,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -59795,7 +59659,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -60009,7 +59873,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -60360,7 +60224,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
 
@@ -60518,7 +60382,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -60841,123 +60705,7 @@
       
       "MOVE_FRUSTRATION",
       "MOVE_SOLAR_BEAM",
-<<<<<<< HEAD
       "MOVE_THUNDERBOLT",
-=======
-      "MOVE_RETURN",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_FLAMETHROWER",
-      "MOVE_FIRE_BLAST",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_ATTRACT",
-      "MOVE_ROUND",
-      "MOVE_ECHOED_VOICE",
-      "MOVE_FLING",
-      "MOVE_INCINERATE",
-      "MOVE_RETALIATE",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [
-      "MOVE_CIRCLE_THROW",
-      "MOVE_DISARMING_VOICE",
-      "MOVE_ENDEAVOR",
-      "MOVE_EXTRASENSORY",
-      "MOVE_FAKE_TEARS",
-      "MOVE_HAMMER_ARM",
-      "MOVE_SMELLING_SALTS",
-      "MOVE_SMOKESCREEN",
-      "MOVE_SNORE",
-      "MOVE_TAKE_DOWN"
-    ],
-    "TutorMoves": []
-  },
-  "LOUDRED": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_POUND"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_UPROAR"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_ASTONISH"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_HOWL"
-      },
-      {
-        "Level": 5,
-        "Move": "MOVE_UPROAR"
-      },
-      {
-        "Level": 11,
-        "Move": "MOVE_ASTONISH"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_HOWL"
-      },
-      {
-        "Level": 20,
-        "Move": "MOVE_BITE"
-      },
-      {
-        "Level": 23,
-        "Move": "MOVE_SUPERSONIC"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_STOMP"
-      },
-      {
-        "Level": 37,
-        "Move": "MOVE_SCREECH"
-      },
-      {
-        "Level": 43,
-        "Move": "MOVE_ROAR"
-      },
-      {
-        "Level": 51,
-        "Move": "MOVE_SYNCHRONOISE"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_REST"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_SLEEP_TALK"
-      },
-      {
-        "Level": 65,
-        "Move": "MOVE_HYPER_VOICE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_ROAR",
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_TAUNT",
-      "MOVE_ICE_BEAM",
-      "MOVE_BLIZZARD",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_FRUSTRATION",
-      "MOVE_SOLAR_BEAM",
-      "MOVE_SMACK_DOWN",
->>>>>>> UseToPullUpdate
       "MOVE_EARTHQUAKE",
     
       "MOVE_RETURN",
@@ -61052,15 +60800,8 @@
       "MOVE_ALLURING_VOICE",
       "MOVE_PSYCHIC_NOISE",
       "MOVE_HAMMER_ARM",
-<<<<<<< HEAD
       "MOVE_STRENGTH",
       "MOVE_ROCK_SMASH"
-=======
-      "MOVE_SMELLING_SALTS",
-      "MOVE_SMOKESCREEN",
-      "MOVE_SNORE",
-      "MOVE_TAKE_DOWN"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [],
     "TutorMoves": []
@@ -61283,16 +61024,9 @@
       "MOVE_BOOMBURST",
       "MOVE_BELLY_DRUM",
       "MOVE_HAMMER_ARM",
-<<<<<<< HEAD
       "MOVE_SURF",
       "MOVE_STRENGTH",
       "MOVE_ROCK_SMASH"
-=======
-      "MOVE_SMELLING_SALTS",
-      "MOVE_SMOKESCREEN",
-      "MOVE_SNORE",
-      "MOVE_TAKE_DOWN"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [],
     "TutorMoves": []
@@ -61333,11 +61067,7 @@
       },
       {
         "Level": 22,
-<<<<<<< HEAD
         "Move": "MOVE_VITAL_THROW"
-=======
-        "Move": "MOVE_SMELLING_SALTS"
->>>>>>> UseToPullUpdate
       },
       {
         "Level": 25,
@@ -61399,7 +61129,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_WHIRLWIND",
       "MOVE_MEGA_KICK",
@@ -61534,11 +61264,7 @@
       },
       {
         "Level": 22,
-<<<<<<< HEAD
         "Move": "MOVE_VITAL_THROW"
-=======
-        "Move": "MOVE_SMELLING_SALTS"
->>>>>>> UseToPullUpdate
       },
       {
         "Level": 26,
@@ -61605,7 +61331,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_WHIRLWIND",
       "MOVE_MEGA_KICK",
@@ -62488,7 +62214,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -62930,29 +62656,10 @@
 
       "MOVE_SWAGGER",
       "MOVE_SLEEP_TALK",
-<<<<<<< HEAD
       "MOVE_DEFENSE_CURL",
       "MOVE_FURY_CUTTER",
       "MOVE_SHADOW_CLAW",
       "MOVE_ROCK_POLISH",
-=======
-      "MOVE_SUBSTITUTE",
-      "MOVE_ROCK_SMASH",
-      "MOVE_CONFIDE",
-      "MOVE_CUT",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [
-      "MOVE_BODY_SLAM",
-      "MOVE_CURSE",
-      "MOVE_DRAGON_RUSH",
-      "MOVE_ENDEAVOR",
-      "MOVE_HEAD_SMASH",
-      "MOVE_IRON_HEAD",
-      "MOVE_REVERSAL",
-      "MOVE_SCREECH",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_STEALTH_ROCK",
 
       "MOVE_CAPTIVATE",
@@ -63119,31 +62826,12 @@
 
       "MOVE_SWAGGER",
       "MOVE_SLEEP_TALK",
-<<<<<<< HEAD
       "MOVE_DEFENSE_CURL",
       "MOVE_FURY_CUTTER",
       "MOVE_SHADOW_CLAW",
       "MOVE_PAYBACK",
       "MOVE_ROCK_POLISH",
       "MOVE_STONE_EDGE",
-=======
-      "MOVE_SUBSTITUTE",
-      "MOVE_ROCK_SMASH",
-      "MOVE_CONFIDE",
-      "MOVE_CUT",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [
-      "MOVE_BODY_SLAM",
-      "MOVE_CURSE",
-      "MOVE_DRAGON_RUSH",
-      "MOVE_ENDEAVOR",
-      "MOVE_HEAD_SMASH",
-      "MOVE_IRON_HEAD",
-      "MOVE_REVERSAL",
-      "MOVE_SCREECH",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_STEALTH_ROCK",
 
       "MOVE_CAPTIVATE",
@@ -63413,26 +63101,8 @@
       "MOVE_HAMMER_ARM",
       "MOVE_CUT",
       "MOVE_SURF",
-<<<<<<< HEAD
       "MOVE_STRENGTH",
       "MOVE_ROCK_SMASH"
-=======
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [
-      "MOVE_BODY_SLAM",
-      "MOVE_CURSE",
-      "MOVE_DRAGON_RUSH",
-      "MOVE_ENDEAVOR",
-      "MOVE_HEAD_SMASH",
-      "MOVE_IRON_HEAD",
-      "MOVE_REVERSAL",
-      "MOVE_SCREECH",
-      "MOVE_SMELLING_SALTS",
-      "MOVE_STEALTH_ROCK",
-      "MOVE_STOMP",
-      "MOVE_SUPERPOWER"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [],
     "TutorMoves": []
@@ -63543,7 +63213,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -63768,7 +63438,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -63960,7 +63630,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -64112,7 +63782,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_BODY_SLAM",
 
@@ -64651,7 +64321,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -64835,7 +64505,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -65176,7 +64846,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -65364,7 +65034,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -65530,7 +65200,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -65706,7 +65376,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -66776,7 +66446,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
@@ -66972,7 +66642,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -67171,7 +66841,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -67228,30 +66898,11 @@
       "MOVE_POWER_UP_PUNCH",
 
       "MOVE_CONFIDE",
-<<<<<<< HEAD
 
       "MOVE_HELPING_HAND",
       "MOVE_SUPERPOWER",
       "MOVE_STOMPING_TANTRUM",
       "MOVE_LOW_KICK",
-=======
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [
-      "MOVE_ASSIST",
-      "MOVE_BATON_PASS",
-      "MOVE_DISABLE",
-      "MOVE_ENCORE",
-      "MOVE_FAKE_OUT",
-      "MOVE_FAKE_TEARS",
-      "MOVE_GUARD_SPLIT",
-      "MOVE_ICY_WIND",
-      "MOVE_PSYCHO_CUT",
-      "MOVE_PSYCHO_SHIFT",
-      "MOVE_RAPID_SPIN",
-      "MOVE_ROLE_PLAY",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_TRICK",
       "MOVE_HYPER_VOICE",
       "MOVE_ZEN_HEADBUTT",
@@ -67929,7 +67580,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -68006,21 +67657,8 @@
     ],
     "EggMoves": [
       "MOVE_DISABLE",
-<<<<<<< HEAD
       "MOVE_ACID",
       "MOVE_COUNTER",
-=======
-      "MOVE_DYNAMIC_PUNCH",
-      "MOVE_FELL_STINGER",
-      "MOVE_GRASS_WHISTLE",
-      "MOVE_LOW_KICK",
-      "MOVE_MAGICAL_LEAF",
-      "MOVE_NASTY_PLOT",
-      "MOVE_ROTOTILLER",
-      "MOVE_SEED_BOMB",
-      "MOVE_SMELLING_SALTS",
-      "MOVE_SWITCHEROO",
->>>>>>> UseToPullUpdate
       "MOVE_TEETER_DANCE",
       "MOVE_BLOCK",
       "MOVE_SWITCHEROO",
@@ -68142,7 +67780,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -68213,7 +67851,6 @@
       "MOVE_ENCORE",
       "MOVE_TOXIC_SPIKES",
       "MOVE_SEED_BOMB",
-<<<<<<< HEAD
       "MOVE_NASTY_PLOT",
       "MOVE_ZEN_HEADBUTT",
       "MOVE_LEAF_STORM",
@@ -68232,12 +67869,6 @@
       "MOVE_STRENGTH",
       "MOVE_FLASH"
 
-=======
-      "MOVE_SMELLING_SALTS",
-      "MOVE_SWITCHEROO",
-      "MOVE_TEETER_DANCE",
-      "MOVE_WORRY_SEED"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [],
     "TutorMoves": []
@@ -68337,7 +67968,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_BODY_SLAM",
@@ -68528,7 +68159,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -68740,7 +68371,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -68956,7 +68587,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -69906,7 +69537,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -70089,7 +69720,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -71572,7 +71203,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_BODY_SLAM",
 
@@ -71750,7 +71381,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -71940,7 +71571,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
@@ -72126,7 +71757,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
@@ -72309,7 +71940,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
@@ -72491,7 +72122,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -73061,7 +72692,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -78850,7 +78481,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -79039,7 +78670,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -79268,7 +78899,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -80016,7 +79647,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_WHIRLWIND",
 
@@ -80152,7 +79783,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -80300,7 +79931,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -80463,7 +80094,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -80630,7 +80261,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -80997,7 +80628,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -81157,7 +80788,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -81320,7 +80951,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -81764,7 +81395,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_WHIRLWIND",
       "MOVE_BODY_SLAM",
@@ -81939,7 +81570,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_WHIRLWIND",
@@ -82385,7 +82016,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-  "WORMADAM_PLANT": {
+  "WORMADAM_PLANT_CLOAK": {
     "LevelMoves": [
       {
         "Level": 0,
@@ -82484,7 +82115,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -82642,7 +82273,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -82796,7 +82427,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -82954,7 +82585,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -83169,7 +82800,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
 
@@ -83358,7 +82989,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -83542,7 +83173,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
 
@@ -83744,7 +83375,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -84557,7 +84188,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -84768,7 +84399,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
       "MOVE_BODY_SLAM",
@@ -84966,7 +84597,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -85537,7 +85168,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -85738,7 +85369,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -85927,7 +85558,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -86096,7 +85727,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -86400,7 +86031,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
 
@@ -86595,7 +86226,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
 
@@ -87152,7 +86783,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
 
@@ -87338,7 +86969,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -87638,7 +87269,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -87793,7 +87424,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
@@ -89443,7 +89074,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_WHIRLWIND",
 
@@ -89626,7 +89257,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_WHIRLWIND",
 
@@ -89822,7 +89453,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -89929,13 +89560,7 @@
       "MOVE_FEINT",
       "MOVE_HEADBUTT",
       "MOVE_QUICK_GUARD",
-<<<<<<< HEAD
       "MOVE_VACUUM_WAVE"
-=======
-      "MOVE_SMELLING_SALTS",
-      "MOVE_VACUUM_WAVE",
-      "MOVE_WAKE_UP_SLAP"
->>>>>>> UseToPullUpdate
     ],
     "TutorMoves": []
   },
@@ -90042,7 +89667,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -90157,13 +89782,7 @@
       "MOVE_FEINT",
       "MOVE_HEADBUTT",
       "MOVE_QUICK_GUARD",
-<<<<<<< HEAD
       "MOVE_VACUUM_WAVE"
-=======
-      "MOVE_SMELLING_SALTS",
-      "MOVE_VACUUM_WAVE",
-      "MOVE_WAKE_UP_SLAP"
->>>>>>> UseToPullUpdate
     ],
     "TutorMoves": []
   },
@@ -90250,7 +89869,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -90396,7 +90015,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -90556,7 +90175,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -91234,7 +90853,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -91638,7 +91257,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -91725,27 +91344,9 @@
       "MOVE_HAMMER_ARM",
       "MOVE_CUT",
       "MOVE_SURF",
-<<<<<<< HEAD
       "MOVE_STRENGTH",
       "MOVE_ROCK_SMASH"
 
-=======
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [
-      "MOVE_AMNESIA",
-      "MOVE_BELCH",
-      "MOVE_BELLY_DRUM",
-      "MOVE_BODY_SLAM",
-      "MOVE_CURSE",
-      "MOVE_HAMMER_ARM",
-      "MOVE_MAGNITUDE",
-      "MOVE_MUDDY_WATER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SMELLING_SALTS",
-      "MOVE_SNORE",
-      "MOVE_ZEN_HEADBUTT"
->>>>>>> UseToPullUpdate
     ],
     "EggMoves": [],
     "TutorMoves": []
@@ -91854,7 +91455,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -92084,7 +91685,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -92270,7 +91871,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -92474,7 +92075,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -92879,7 +92480,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -93413,7 +93014,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -93819,7 +93420,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -94020,7 +93621,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -94466,7 +94067,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -94842,7 +94443,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -94988,7 +94589,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -95135,7 +94736,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -95285,7 +94886,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -95434,7 +95035,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
 
@@ -95580,7 +95181,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -97685,7 +97286,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -99665,7 +99266,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -99846,7 +99447,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
 
@@ -100040,7 +99641,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -100257,7 +99858,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -101259,7 +100860,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -101427,7 +101028,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -101601,7 +101202,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
 
@@ -101795,7 +101396,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
 
@@ -101973,7 +101574,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -102167,7 +101768,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -102349,7 +101950,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
 
@@ -102550,7 +102151,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
 
@@ -104258,7 +103859,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
@@ -104439,7 +104040,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
@@ -105164,7 +104765,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
 
@@ -105240,11 +104841,6 @@
       "MOVE_DEFOG",
       "MOVE_DETECT",
       "MOVE_MACH_PUNCH",
-<<<<<<< HEAD
-=======
-      "MOVE_REVERSAL",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_WIDE_GUARD"
     ],
     "TutorMoves": []
@@ -105343,7 +104939,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -105424,11 +105020,6 @@
       "MOVE_DEFOG",
       "MOVE_DETECT",
       "MOVE_MACH_PUNCH",
-<<<<<<< HEAD
-=======
-      "MOVE_REVERSAL",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_WIDE_GUARD"
     ],
     "TutorMoves": []
@@ -105528,7 +105119,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -105616,11 +105207,6 @@
       "MOVE_DEFOG",
       "MOVE_DETECT",
       "MOVE_MACH_PUNCH",
-<<<<<<< HEAD
-=======
-      "MOVE_REVERSAL",
-      "MOVE_SMELLING_SALTS",
->>>>>>> UseToPullUpdate
       "MOVE_WIDE_GUARD"
     ],
     "TutorMoves": []
@@ -107650,7 +107236,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -108664,7 +108250,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -108852,7 +108438,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -109063,7 +108649,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -109271,7 +108857,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
@@ -109449,7 +109035,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
@@ -109645,7 +109231,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
@@ -109832,7 +109418,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
@@ -110507,7 +110093,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -110707,7 +110293,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -110920,7 +110506,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
@@ -111097,7 +110683,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -111257,7 +110843,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -111425,7 +111011,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -112310,7 +111896,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -112474,7 +112060,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -112645,7 +112231,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -112840,7 +112426,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -113035,7 +112621,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -113233,7 +112819,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -113437,7 +113023,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
 
       "MOVE_TAKE_DOWN",
@@ -113611,7 +113197,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
 
       "MOVE_TAKE_DOWN",
@@ -113781,7 +113367,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -113972,7 +113558,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -114164,7 +113750,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_BODY_SLAM",
@@ -117263,7 +116849,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -117443,7 +117029,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -118784,7 +118370,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
@@ -118969,7 +118555,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
@@ -119150,7 +118736,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
 
       "MOVE_TAKE_DOWN",
@@ -119316,7 +118902,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
 
       "MOVE_TAKE_DOWN",
@@ -119484,7 +119070,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
 
       "MOVE_TAKE_DOWN",
@@ -120264,7 +119850,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -120472,7 +120058,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -121553,16 +121139,8 @@
     ],
     "EggMoves": [
       "MOVE_FEINT",
-<<<<<<< HEAD
       "MOVE_FOCUS_PUNCH",
       "MOVE_KNOCK_OFF"
-=======
-      "MOVE_KNOCK_OFF",
-      "MOVE_LOW_KICK",
-      "MOVE_ME_FIRST",
-      "MOVE_SMELLING_SALTS",
-      "MOVE_VITAL_THROW"
->>>>>>> UseToPullUpdate
     ],
     "TutorMoves": []
   },
@@ -121756,16 +121334,8 @@
     ],
     "EggMoves": [
       "MOVE_FEINT",
-<<<<<<< HEAD
       "MOVE_FOCUS_PUNCH",
       "MOVE_KNOCK_OFF"
-=======
-      "MOVE_KNOCK_OFF",
-      "MOVE_LOW_KICK",
-      "MOVE_ME_FIRST",
-      "MOVE_SMELLING_SALTS",
-      "MOVE_VITAL_THROW"
->>>>>>> UseToPullUpdate
     ],
     "TutorMoves": []
   },
@@ -122080,7 +121650,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -122289,7 +121859,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -122498,7 +122068,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -122692,7 +122262,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -123576,7 +123146,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -123756,7 +123326,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -123949,7 +123519,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_BODY_SLAM",
@@ -124275,7 +123845,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -124445,7 +124015,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -124630,7 +124200,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_BODY_SLAM",
 
@@ -125653,7 +125223,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_MEGA_PUNCH",
       "MOVE_RAZOR_WIND",
@@ -125843,7 +125413,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_BODY_SLAM",
 
@@ -128351,7 +127921,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_OVERHEAT",
 
@@ -128526,7 +128096,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
@@ -128728,7 +128298,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
@@ -128913,7 +128483,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -129076,7 +128646,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -129267,7 +128837,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -129460,7 +129030,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
 
@@ -129631,7 +129201,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -129802,7 +129372,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
@@ -129957,7 +129527,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
@@ -130127,7 +129697,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
@@ -130394,7 +129964,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
 
@@ -130556,7 +130126,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_SWORDS_DANCE",
@@ -130720,7 +130290,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_SWORDS_DANCE",
@@ -132070,7 +131640,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -132689,2055 +132259,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-<<<<<<< HEAD
   "MEOWSTIC_FEMALE": {
-=======
-  "YVELTAL": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_HURRICANE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_RAZOR_WIND"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_TAUNT"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_ROOST"
-      },
-      {
-        "Level": 5,
-        "Move": "MOVE_DOUBLE_TEAM"
-      },
-      {
-        "Level": 10,
-        "Move": "MOVE_AIR_SLASH"
-      },
-      {
-        "Level": 18,
-        "Move": "MOVE_SNARL"
-      },
-      {
-        "Level": 26,
-        "Move": "MOVE_OBLIVION_WING"
-      },
-      {
-        "Level": 35,
-        "Move": "MOVE_DISABLE"
-      },
-      {
-        "Level": 44,
-        "Move": "MOVE_DARK_PULSE"
-      },
-      {
-        "Level": 51,
-        "Move": "MOVE_FOUL_PLAY"
-      },
-      {
-        "Level": 55,
-        "Move": "MOVE_PHANTOM_FORCE"
-      },
-      {
-        "Level": 59,
-        "Move": "MOVE_PSYCHIC"
-      },
-      {
-        "Level": 63,
-        "Move": "MOVE_DRAGON_RUSH"
-      },
-      {
-        "Level": 72,
-        "Move": "MOVE_FOCUS_BLAST"
-      },
-      {
-        "Level": 80,
-        "Move": "MOVE_SUCKER_PUNCH"
-      },
-      {
-        "Level": 88,
-        "Move": "MOVE_HYPER_BEAM"
-      },
-      {
-        "Level": 93,
-        "Move": "MOVE_SKY_ATTACK"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_HONE_CLAWS",
-      "MOVE_DRAGON_CLAW",
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_TAUNT",
-      "MOVE_HYPER_BEAM",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_ROOST",
-      "MOVE_FRUSTRATION",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_AERIAL_ACE",
-      "MOVE_TORMENT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_THIEF",
-      "MOVE_ROUND",
-      "MOVE_STEEL_WING",
-      "MOVE_FOCUS_BLAST",
-      "MOVE_SKY_DROP",
-      "MOVE_ACROBATICS",
-      "MOVE_EMBARGO",
-      "MOVE_SHADOW_CLAW",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_ROCK_SLIDE",
-      "MOVE_DREAM_EATER",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_U_TURN",
-      "MOVE_SUBSTITUTE",
-      "MOVE_SNARL",
-      "MOVE_DARK_PULSE",
-      "MOVE_CONFIDE",
-      "MOVE_CUT",
-      "MOVE_FLY"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "ZYGARDE": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_GLARE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_BULLDOZE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_DRAGON_BREATH"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_BITE"
-      },
-      {
-        "Level": 5,
-        "Move": "MOVE_SAFEGUARD"
-      },
-      {
-        "Level": 10,
-        "Move": "MOVE_DIG"
-      },
-      {
-        "Level": 18,
-        "Move": "MOVE_BIND"
-      },
-      {
-        "Level": 26,
-        "Move": "MOVE_LANDS_WRATH"
-      },
-      {
-        "Level": 35,
-        "Move": "MOVE_SANDSTORM"
-      },
-      {
-        "Level": 44,
-        "Move": "MOVE_HAZE"
-      },
-      {
-        "Level": 51,
-        "Move": "MOVE_CRUNCH"
-      },
-      {
-        "Level": 55,
-        "Move": "MOVE_EARTHQUAKE"
-      },
-      {
-        "Level": 59,
-        "Move": "MOVE_CAMOUFLAGE"
-      },
-      {
-        "Level": 63,
-        "Move": "MOVE_DRAGON_PULSE"
-      },
-      {
-        "Level": 72,
-        "Move": "MOVE_DRAGON_DANCE"
-      },
-      {
-        "Level": 80,
-        "Move": "MOVE_COIL"
-      },
-      {
-        "Level": 88,
-        "Move": "MOVE_EXTREME_SPEED"
-      },
-      {
-        "Level": 93,
-        "Move": "MOVE_OUTRAGE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_HYPER_BEAM",
-      "MOVE_PROTECT",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_EARTHQUAKE",
-      "MOVE_RETURN",
-      "MOVE_DIG",
-      "MOVE_BRICK_BREAK",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_SLUDGE_WAVE",
-      "MOVE_SANDSTORM",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_ROUND",
-      "MOVE_FOCUS_BLAST",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_STONE_EDGE",
-      "MOVE_BULLDOZE",
-      "MOVE_ROCK_SLIDE",
-      "MOVE_DRAGON_TAIL",
-      "MOVE_GRASS_KNOT",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_ROCK_SMASH",
-      "MOVE_CONFIDE",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [],
-    "TutorMoves": [
-      "MOVE_DRACO_METEOR"
-    ]
-  },
-  "DIANCIE": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_TACKLE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_HARDEN"
-      },
-      {
-        "Level": 5,
-        "Move": "MOVE_ROCK_THROW"
-      },
-      {
-        "Level": 8,
-        "Move": "MOVE_SHARPEN"
-      },
-      {
-        "Level": 12,
-        "Move": "MOVE_SMACK_DOWN"
-      },
-      {
-        "Level": 18,
-        "Move": "MOVE_REFLECT"
-      },
-      {
-        "Level": 21,
-        "Move": "MOVE_STEALTH_ROCK"
-      },
-      {
-        "Level": 27,
-        "Move": "MOVE_GUARD_SPLIT"
-      },
-      {
-        "Level": 31,
-        "Move": "MOVE_ANCIENT_POWER"
-      },
-      {
-        "Level": 35,
-        "Move": "MOVE_FLAIL"
-      },
-      {
-        "Level": 40,
-        "Move": "MOVE_SKILL_SWAP"
-      },
-      {
-        "Level": 46,
-        "Move": "MOVE_TRICK_ROOM"
-      },
-      {
-        "Level": 49,
-        "Move": "MOVE_STONE_EDGE"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_MOONBLAST"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_DIAMOND_STORM"
-      },
-      {
-        "Level": 60,
-        "Move": "MOVE_LIGHT_SCREEN"
-      },
-      {
-        "Level": 70,
-        "Move": "MOVE_SAFEGUARD"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_PSYSHOCK",
-      "MOVE_CALM_MIND",
-      "MOVE_TOXIC",
-      "MOVE_HAIL",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_HYPER_BEAM",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_SMACK_DOWN",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_SANDSTORM",
-      "MOVE_ROCK_TOMB",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_ROUND",
-      "MOVE_EXPLOSION",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_ROCK_POLISH",
-      "MOVE_FLASH",
-      "MOVE_STONE_EDGE",
-      "MOVE_GYRO_BALL",
-      "MOVE_PSYCH_UP",
-      "MOVE_ROCK_SLIDE",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_TRICK_ROOM",
-      "MOVE_NATURE_POWER",
-      "MOVE_DAZZLING_GLEAM",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "HOOPA_CONFINED": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_HYPERSPACE_HOLE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_TRICK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_DESTINY_BOND"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_ALLY_SWITCH"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CONFUSION"
-      },
-      {
-        "Level": 6,
-        "Move": "MOVE_ASTONISH"
-      },
-      {
-        "Level": 10,
-        "Move": "MOVE_MAGIC_COAT"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_PSYBEAM"
-      },
-      {
-        "Level": 19,
-        "Move": "MOVE_LIGHT_SCREEN"
-      },
-      {
-        "Level": 25,
-        "Move": "MOVE_SKILL_SWAP"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_POWER_SPLIT"
-      },
-      {
-        "Level": 35,
-        "Move": "MOVE_GUARD_SPLIT"
-      },
-      {
-        "Level": 46,
-        "Move": "MOVE_PHANTOM_FORCE"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_WONDER_ROOM"
-      },
-      {
-        "Level": 55,
-        "Move": "MOVE_TRICK_ROOM"
-      },
-      {
-        "Level": 68,
-        "Move": "MOVE_SHADOW_BALL"
-      },
-      {
-        "Level": 75,
-        "Move": "MOVE_PSYCHIC"
-      },
-      {
-        "Level": 85,
-        "Move": "MOVE_HYPERSPACE_HOLE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_PSYSHOCK",
-      "MOVE_CALM_MIND",
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_TAUNT",
-      "MOVE_HYPER_BEAM",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_THUNDERBOLT",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_SHADOW_BALL",
-      "MOVE_BRICK_BREAK",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_TORMENT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_THIEF",
-      "MOVE_ROUND",
-      "MOVE_FOCUS_BLAST",
-      "MOVE_ENERGY_BALL",
-      "MOVE_FLING",
-      "MOVE_CHARGE_BEAM",
-      "MOVE_QUASH",
-      "MOVE_EMBARGO",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_FLASH",
-      "MOVE_THUNDER_WAVE",
-      "MOVE_PSYCH_UP",
-      "MOVE_DREAM_EATER",
-      "MOVE_GRASS_KNOT",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_TRICK_ROOM",
-      "MOVE_POWER_UP_PUNCH",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "VOLCANION": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_STEAM_ERUPTION"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_FLARE_BLITZ"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_TAKE_DOWN"
-      },
-      {
-        "Level": 8,
-        "Move": "MOVE_MIST"
-      },
-      {
-        "Level": 11,
-        "Move": "MOVE_HAZE"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_FLAME_CHARGE"
-      },
-      {
-        "Level": 21,
-        "Move": "MOVE_WATER_PULSE"
-      },
-      {
-        "Level": 28,
-        "Move": "MOVE_STOMP"
-      },
-      {
-        "Level": 32,
-        "Move": "MOVE_SCALD"
-      },
-      {
-        "Level": 40,
-        "Move": "MOVE_WEATHER_BALL"
-      },
-      {
-        "Level": 46,
-        "Move": "MOVE_BODY_SLAM"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_HYDRO_PUMP"
-      },
-      {
-        "Level": 58,
-        "Move": "MOVE_FLARE_BLITZ"
-      },
-      {
-        "Level": 65,
-        "Move": "MOVE_OVERHEAT"
-      },
-      {
-        "Level": 76,
-        "Move": "MOVE_EXPLOSION"
-      },
-      {
-        "Level": 85,
-        "Move": "MOVE_STEAM_ERUPTION"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_ROAR",
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_HYPER_BEAM",
-      "MOVE_PROTECT",
-      "MOVE_FRUSTRATION",
-      "MOVE_SOLAR_BEAM",
-      "MOVE_SMACK_DOWN",
-      "MOVE_EARTHQUAKE",
-      "MOVE_RETURN",
-      "MOVE_BRICK_BREAK",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_SLUDGE_WAVE",
-      "MOVE_FLAMETHROWER",
-      "MOVE_SLUDGE_BOMB",
-      "MOVE_SANDSTORM",
-      "MOVE_FIRE_BLAST",
-      "MOVE_FACADE",
-      "MOVE_FLAME_CHARGE",
-      "MOVE_REST",
-      "MOVE_ROUND",
-      "MOVE_OVERHEAT",
-      "MOVE_FOCUS_BLAST",
-      "MOVE_SCALD",
-      "MOVE_FLING",
-      "MOVE_INCINERATE",
-      "MOVE_WILL_O_WISP",
-      "MOVE_EXPLOSION",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_STONE_EDGE",
-      "MOVE_GYRO_BALL",
-      "MOVE_BULLDOZE",
-      "MOVE_ROCK_SLIDE",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_FLASH_CANNON",
-      "MOVE_ROCK_SMASH",
-      "MOVE_CONFIDE",
-      "MOVE_CUT",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "DEOXYS_ATTACK": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_LEER"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_WRAP"
-      },
-      {
-        "Level": 9,
-        "Move": "MOVE_NIGHT_SHADE"
-      },
-      {
-        "Level": 17,
-        "Move": "MOVE_TELEPORT"
-      },
-      {
-        "Level": 25,
-        "Move": "MOVE_TAUNT"
-      },
-      {
-        "Level": 33,
-        "Move": "MOVE_PURSUIT"
-      },
-      {
-        "Level": 41,
-        "Move": "MOVE_PSYCHIC"
-      },
-      {
-        "Level": 49,
-        "Move": "MOVE_SUPERPOWER"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_PSYCHO_SHIFT"
-      },
-      {
-        "Level": 65,
-        "Move": "MOVE_ZEN_HEADBUTT"
-      },
-      {
-        "Level": 73,
-        "Move": "MOVE_COSMIC_POWER"
-      },
-      {
-        "Level": 81,
-        "Move": "MOVE_ZAP_CANNON"
-      },
-      {
-        "Level": 89,
-        "Move": "MOVE_PSYCHO_BOOST"
-      },
-      {
-        "Level": 97,
-        "Move": "MOVE_HYPER_BEAM"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_PSYSHOCK",
-      "MOVE_CALM_MIND",
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_TAUNT",
-      "MOVE_ICE_BEAM",
-      "MOVE_HYPER_BEAM",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_SOLAR_BEAM",
-      "MOVE_THUNDERBOLT",
-      "MOVE_THUNDER",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_SHADOW_BALL",
-      "MOVE_BRICK_BREAK",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_ROCK_TOMB",
-      "MOVE_AERIAL_ACE",
-      "MOVE_TORMENT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_LOW_SWEEP",
-      "MOVE_ROUND",
-      "MOVE_FOCUS_BLAST",
-      "MOVE_ENERGY_BALL",
-      "MOVE_FLING",
-      "MOVE_CHARGE_BEAM",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_FLASH",
-      "MOVE_THUNDER_WAVE",
-      "MOVE_PSYCH_UP",
-      "MOVE_ROCK_SLIDE",
-      "MOVE_POISON_JAB",
-      "MOVE_DREAM_EATER",
-      "MOVE_GRASS_KNOT",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_FLASH_CANNON",
-      "MOVE_TRICK_ROOM",
-      "MOVE_ROCK_SMASH",
-      "MOVE_DARK_PULSE",
-      "MOVE_POWER_UP_PUNCH",
-      "MOVE_CONFIDE",
-      "MOVE_CUT",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "DEOXYS_DEFENSE": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_LEER"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_WRAP"
-      },
-      {
-        "Level": 9,
-        "Move": "MOVE_NIGHT_SHADE"
-      },
-      {
-        "Level": 17,
-        "Move": "MOVE_TELEPORT"
-      },
-      {
-        "Level": 25,
-        "Move": "MOVE_KNOCK_OFF"
-      },
-      {
-        "Level": 33,
-        "Move": "MOVE_SPIKES"
-      },
-      {
-        "Level": 41,
-        "Move": "MOVE_PSYCHIC"
-      },
-      {
-        "Level": 49,
-        "Move": "MOVE_SNATCH"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_PSYCHO_SHIFT"
-      },
-      {
-        "Level": 65,
-        "Move": "MOVE_ZEN_HEADBUTT"
-      },
-      {
-        "Level": 73,
-        "Move": "MOVE_IRON_DEFENSE"
-      },
-      {
-        "Level": 73,
-        "Move": "MOVE_AMNESIA"
-      },
-      {
-        "Level": 81,
-        "Move": "MOVE_RECOVER"
-      },
-      {
-        "Level": 89,
-        "Move": "MOVE_PSYCHO_BOOST"
-      },
-      {
-        "Level": 97,
-        "Move": "MOVE_COUNTER"
-      },
-      {
-        "Level": 97,
-        "Move": "MOVE_MIRROR_COAT"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_PSYSHOCK",
-      "MOVE_CALM_MIND",
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_TAUNT",
-      "MOVE_ICE_BEAM",
-      "MOVE_HYPER_BEAM",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_SOLAR_BEAM",
-      "MOVE_THUNDERBOLT",
-      "MOVE_THUNDER",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_SHADOW_BALL",
-      "MOVE_BRICK_BREAK",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_ROCK_TOMB",
-      "MOVE_AERIAL_ACE",
-      "MOVE_TORMENT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_LOW_SWEEP",
-      "MOVE_ROUND",
-      "MOVE_FOCUS_BLAST",
-      "MOVE_ENERGY_BALL",
-      "MOVE_FLING",
-      "MOVE_CHARGE_BEAM",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_FLASH",
-      "MOVE_THUNDER_WAVE",
-      "MOVE_PSYCH_UP",
-      "MOVE_ROCK_SLIDE",
-      "MOVE_POISON_JAB",
-      "MOVE_DREAM_EATER",
-      "MOVE_GRASS_KNOT",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_FLASH_CANNON",
-      "MOVE_TRICK_ROOM",
-      "MOVE_ROCK_SMASH",
-      "MOVE_DARK_PULSE",
-      "MOVE_POWER_UP_PUNCH",
-      "MOVE_CONFIDE",
-      "MOVE_CUT",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "DEOXYS_SPEED": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_LEER"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_WRAP"
-      },
-      {
-        "Level": 9,
-        "Move": "MOVE_NIGHT_SHADE"
-      },
-      {
-        "Level": 17,
-        "Move": "MOVE_DOUBLE_TEAM"
-      },
-      {
-        "Level": 25,
-        "Move": "MOVE_KNOCK_OFF"
-      },
-      {
-        "Level": 33,
-        "Move": "MOVE_PURSUIT"
-      },
-      {
-        "Level": 41,
-        "Move": "MOVE_PSYCHIC"
-      },
-      {
-        "Level": 49,
-        "Move": "MOVE_SWIFT"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_PSYCHO_SHIFT"
-      },
-      {
-        "Level": 65,
-        "Move": "MOVE_ZEN_HEADBUTT"
-      },
-      {
-        "Level": 73,
-        "Move": "MOVE_AGILITY"
-      },
-      {
-        "Level": 81,
-        "Move": "MOVE_RECOVER"
-      },
-      {
-        "Level": 89,
-        "Move": "MOVE_PSYCHO_BOOST"
-      },
-      {
-        "Level": 97,
-        "Move": "MOVE_EXTREME_SPEED"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_PSYSHOCK",
-      "MOVE_CALM_MIND",
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_TAUNT",
-      "MOVE_ICE_BEAM",
-      "MOVE_HYPER_BEAM",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_SOLAR_BEAM",
-      "MOVE_THUNDERBOLT",
-      "MOVE_THUNDER",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_SHADOW_BALL",
-      "MOVE_BRICK_BREAK",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_ROCK_TOMB",
-      "MOVE_AERIAL_ACE",
-      "MOVE_TORMENT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_LOW_SWEEP",
-      "MOVE_ROUND",
-      "MOVE_FOCUS_BLAST",
-      "MOVE_ENERGY_BALL",
-      "MOVE_FLING",
-      "MOVE_CHARGE_BEAM",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_FLASH",
-      "MOVE_THUNDER_WAVE",
-      "MOVE_PSYCH_UP",
-      "MOVE_ROCK_SLIDE",
-      "MOVE_POISON_JAB",
-      "MOVE_DREAM_EATER",
-      "MOVE_GRASS_KNOT",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_FLASH_CANNON",
-      "MOVE_TRICK_ROOM",
-      "MOVE_ROCK_SMASH",
-      "MOVE_DARK_PULSE",
-      "MOVE_POWER_UP_PUNCH",
-      "MOVE_CONFIDE",
-      "MOVE_CUT",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "WORMADAM_SANDY": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_TACKLE"
-      },
-      {
-        "Level": 10,
-        "Move": "MOVE_PROTECT"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_BUG_BITE"
-      },
-      {
-        "Level": 20,
-        "Move": "MOVE_HIDDEN_POWER"
-      },
-      {
-        "Level": 23,
-        "Move": "MOVE_CONFUSION"
-      },
-      {
-        "Level": 26,
-        "Move": "MOVE_ROCK_BLAST"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_HARDEN"
-      },
-      {
-        "Level": 32,
-        "Move": "MOVE_PSYBEAM"
-      },
-      {
-        "Level": 35,
-        "Move": "MOVE_CAPTIVATE"
-      },
-      {
-        "Level": 38,
-        "Move": "MOVE_FLAIL"
-      },
-      {
-        "Level": 41,
-        "Move": "MOVE_ATTRACT"
-      },
-      {
-        "Level": 44,
-        "Move": "MOVE_PSYCHIC"
-      },
-      {
-        "Level": 47,
-        "Move": "MOVE_FISSURE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_TOXIC",
-      "MOVE_VENOSHOCK",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_HYPER_BEAM",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_EARTHQUAKE",
-      "MOVE_RETURN",
-      "MOVE_DIG",
-      "MOVE_PSYCHIC",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_SANDSTORM",
-      "MOVE_ROCK_TOMB",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_ATTRACT",
-      "MOVE_THIEF",
-      "MOVE_ROUND",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_FLASH",
-      "MOVE_STRUGGLE_BUG",
-      "MOVE_PSYCH_UP",
-      "MOVE_BULLDOZE",
-      "MOVE_INFESTATION",
-      "MOVE_DREAM_EATER",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "WORMADAM_TRASH": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_TACKLE"
-      },
-      {
-        "Level": 10,
-        "Move": "MOVE_PROTECT"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_BUG_BITE"
-      },
-      {
-        "Level": 20,
-        "Move": "MOVE_HIDDEN_POWER"
-      },
-      {
-        "Level": 23,
-        "Move": "MOVE_CONFUSION"
-      },
-      {
-        "Level": 26,
-        "Move": "MOVE_MIRROR_SHOT"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_METAL_SOUND"
-      },
-      {
-        "Level": 32,
-        "Move": "MOVE_PSYBEAM"
-      },
-      {
-        "Level": 35,
-        "Move": "MOVE_CAPTIVATE"
-      },
-      {
-        "Level": 38,
-        "Move": "MOVE_FLAIL"
-      },
-      {
-        "Level": 41,
-        "Move": "MOVE_ATTRACT"
-      },
-      {
-        "Level": 44,
-        "Move": "MOVE_PSYCHIC"
-      },
-      {
-        "Level": 47,
-        "Move": "MOVE_IRON_HEAD"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_TOXIC",
-      "MOVE_VENOSHOCK",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_HYPER_BEAM",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_ATTRACT",
-      "MOVE_THIEF",
-      "MOVE_ROUND",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_FLASH",
-      "MOVE_GYRO_BALL",
-      "MOVE_STRUGGLE_BUG",
-      "MOVE_PSYCH_UP",
-      "MOVE_INFESTATION",
-      "MOVE_DREAM_EATER",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_FLASH_CANNON",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "ROTOM_HEAT": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_DISCHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_TRICK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_ASTONISH"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_WAVE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_SHOCK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CONFUSE_RAY"
-      },
-      {
-        "Level": 8,
-        "Move": "MOVE_UPROAR"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_DOUBLE_TEAM"
-      },
-      {
-        "Level": 22,
-        "Move": "MOVE_SHOCK_WAVE"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_OMINOUS_WIND"
-      },
-      {
-        "Level": 36,
-        "Move": "MOVE_SUBSTITUTE"
-      },
-      {
-        "Level": 43,
-        "Move": "MOVE_ELECTRO_BALL"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_HEX"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 64,
-        "Move": "MOVE_DISCHARGE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_FRUSTRATION",
-      "MOVE_THUNDERBOLT",
-      "MOVE_THUNDER",
-      "MOVE_RETURN",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_THIEF",
-      "MOVE_ROUND",
-      "MOVE_CHARGE_BEAM",
-      "MOVE_WILL_O_WISP",
-      "MOVE_FLASH",
-      "MOVE_VOLT_SWITCH",
-      "MOVE_THUNDER_WAVE",
-      "MOVE_PSYCH_UP",
-      "MOVE_DREAM_EATER",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_DARK_PULSE",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "ROTOM_WASH": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_DISCHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_TRICK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_ASTONISH"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_WAVE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_SHOCK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CONFUSE_RAY"
-      },
-      {
-        "Level": 8,
-        "Move": "MOVE_UPROAR"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_DOUBLE_TEAM"
-      },
-      {
-        "Level": 22,
-        "Move": "MOVE_SHOCK_WAVE"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_OMINOUS_WIND"
-      },
-      {
-        "Level": 36,
-        "Move": "MOVE_SUBSTITUTE"
-      },
-      {
-        "Level": 43,
-        "Move": "MOVE_ELECTRO_BALL"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_HEX"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 64,
-        "Move": "MOVE_DISCHARGE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_FRUSTRATION",
-      "MOVE_THUNDERBOLT",
-      "MOVE_THUNDER",
-      "MOVE_RETURN",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_THIEF",
-      "MOVE_ROUND",
-      "MOVE_CHARGE_BEAM",
-      "MOVE_WILL_O_WISP",
-      "MOVE_FLASH",
-      "MOVE_VOLT_SWITCH",
-      "MOVE_THUNDER_WAVE",
-      "MOVE_PSYCH_UP",
-      "MOVE_DREAM_EATER",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_DARK_PULSE",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "ROTOM_FROST": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_DISCHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_TRICK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_ASTONISH"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_WAVE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_SHOCK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CONFUSE_RAY"
-      },
-      {
-        "Level": 8,
-        "Move": "MOVE_UPROAR"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_DOUBLE_TEAM"
-      },
-      {
-        "Level": 22,
-        "Move": "MOVE_SHOCK_WAVE"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_OMINOUS_WIND"
-      },
-      {
-        "Level": 36,
-        "Move": "MOVE_SUBSTITUTE"
-      },
-      {
-        "Level": 43,
-        "Move": "MOVE_ELECTRO_BALL"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_HEX"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 64,
-        "Move": "MOVE_DISCHARGE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_FRUSTRATION",
-      "MOVE_THUNDERBOLT",
-      "MOVE_THUNDER",
-      "MOVE_RETURN",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_THIEF",
-      "MOVE_ROUND",
-      "MOVE_CHARGE_BEAM",
-      "MOVE_WILL_O_WISP",
-      "MOVE_FLASH",
-      "MOVE_VOLT_SWITCH",
-      "MOVE_THUNDER_WAVE",
-      "MOVE_PSYCH_UP",
-      "MOVE_DREAM_EATER",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_DARK_PULSE",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "ROTOM_FAN": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_DISCHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_TRICK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_ASTONISH"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_WAVE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_SHOCK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CONFUSE_RAY"
-      },
-      {
-        "Level": 8,
-        "Move": "MOVE_UPROAR"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_DOUBLE_TEAM"
-      },
-      {
-        "Level": 22,
-        "Move": "MOVE_SHOCK_WAVE"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_OMINOUS_WIND"
-      },
-      {
-        "Level": 36,
-        "Move": "MOVE_SUBSTITUTE"
-      },
-      {
-        "Level": 43,
-        "Move": "MOVE_ELECTRO_BALL"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_HEX"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 64,
-        "Move": "MOVE_DISCHARGE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_FRUSTRATION",
-      "MOVE_THUNDERBOLT",
-      "MOVE_THUNDER",
-      "MOVE_RETURN",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_THIEF",
-      "MOVE_ROUND",
-      "MOVE_CHARGE_BEAM",
-      "MOVE_WILL_O_WISP",
-      "MOVE_FLASH",
-      "MOVE_VOLT_SWITCH",
-      "MOVE_THUNDER_WAVE",
-      "MOVE_PSYCH_UP",
-      "MOVE_DREAM_EATER",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_DARK_PULSE",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "ROTOM_MOW": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_DISCHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_TRICK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_ASTONISH"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_WAVE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_THUNDER_SHOCK"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_CONFUSE_RAY"
-      },
-      {
-        "Level": 8,
-        "Move": "MOVE_UPROAR"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_DOUBLE_TEAM"
-      },
-      {
-        "Level": 22,
-        "Move": "MOVE_SHOCK_WAVE"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_OMINOUS_WIND"
-      },
-      {
-        "Level": 36,
-        "Move": "MOVE_SUBSTITUTE"
-      },
-      {
-        "Level": 43,
-        "Move": "MOVE_ELECTRO_BALL"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_HEX"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_CHARGE"
-      },
-      {
-        "Level": 64,
-        "Move": "MOVE_DISCHARGE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_FRUSTRATION",
-      "MOVE_THUNDERBOLT",
-      "MOVE_THUNDER",
-      "MOVE_RETURN",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_THIEF",
-      "MOVE_ROUND",
-      "MOVE_CHARGE_BEAM",
-      "MOVE_WILL_O_WISP",
-      "MOVE_FLASH",
-      "MOVE_VOLT_SWITCH",
-      "MOVE_THUNDER_WAVE",
-      "MOVE_PSYCH_UP",
-      "MOVE_DREAM_EATER",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_DARK_PULSE",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "SHAYMIN_SKY": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_GROWTH"
-      },
-      {
-        "Level": 10,
-        "Move": "MOVE_MAGICAL_LEAF"
-      },
-      {
-        "Level": 19,
-        "Move": "MOVE_LEECH_SEED"
-      },
-      {
-        "Level": 28,
-        "Move": "MOVE_QUICK_ATTACK"
-      },
-      {
-        "Level": 37,
-        "Move": "MOVE_SWEET_SCENT"
-      },
-      {
-        "Level": 46,
-        "Move": "MOVE_NATURAL_GIFT"
-      },
-      {
-        "Level": 55,
-        "Move": "MOVE_WORRY_SEED"
-      },
-      {
-        "Level": 64,
-        "Move": "MOVE_AIR_SLASH"
-      },
-      {
-        "Level": 73,
-        "Move": "MOVE_ENERGY_BALL"
-      },
-      {
-        "Level": 82,
-        "Move": "MOVE_SWEET_KISS"
-      },
-      {
-        "Level": 91,
-        "Move": "MOVE_LEAF_STORM"
-      },
-      {
-        "Level": 100,
-        "Move": "MOVE_SEED_FLARE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_HYPER_BEAM",
-      "MOVE_PROTECT",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_SOLAR_BEAM",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_ROUND",
-      "MOVE_ENERGY_BALL",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_FLASH",
-      "MOVE_SWORDS_DANCE",
-      "MOVE_PSYCH_UP",
-      "MOVE_GRASS_KNOT",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_NATURE_POWER",
-      "MOVE_DAZZLING_GLEAM",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [],
-    "TutorMoves": []
-  },
-  "KYUREM_BLACK": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_ICY_WIND"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_DRAGON_RAGE"
-      },
-      {
-        "Level": 8,
-        "Move": "MOVE_IMPRISON"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_ANCIENT_POWER"
-      },
-      {
-        "Level": 22,
-        "Move": "MOVE_ICE_BEAM"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_DRAGON_BREATH"
-      },
-      {
-        "Level": 36,
-        "Move": "MOVE_SLASH"
-      },
-      {
-        "Level": 43,
-        "Move": "MOVE_FUSION_BOLT"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_FREEZE_SHOCK"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_DRAGON_PULSE"
-      },
-      {
-        "Level": 64,
-        "Move": "MOVE_IMPRISON"
-      },
-      {
-        "Level": 71,
-        "Move": "MOVE_ENDEAVOR"
-      },
-      {
-        "Level": 78,
-        "Move": "MOVE_BLIZZARD"
-      },
-      {
-        "Level": 85,
-        "Move": "MOVE_OUTRAGE"
-      },
-      {
-        "Level": 92,
-        "Move": "MOVE_HYPER_VOICE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_HONE_CLAWS",
-      "MOVE_DRAGON_CLAW",
-      "MOVE_TOXIC",
-      "MOVE_HAIL",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_ICE_BEAM",
-      "MOVE_BLIZZARD",
-      "MOVE_HYPER_BEAM",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_ROOST",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_ROCK_TOMB",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_ROUND",
-      "MOVE_ECHOED_VOICE",
-      "MOVE_STEEL_WING",
-      "MOVE_FOCUS_BLAST",
-      "MOVE_FLING",
-      "MOVE_SHADOW_CLAW",
-      "MOVE_PAYBACK",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_STONE_EDGE",
-      "MOVE_ROCK_SLIDE",
-      "MOVE_DRAGON_TAIL",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_FLASH_CANNON",
-      "MOVE_ROCK_SMASH",
-      "MOVE_CONFIDE",
-      "MOVE_CUT",
-      "MOVE_FLY",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [],
-    "TutorMoves": [
-      "MOVE_DRACO_METEOR"
-    ]
-  },
-  "KYUREM_WHITE": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_ICY_WIND"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_DRAGON_RAGE"
-      },
-      {
-        "Level": 8,
-        "Move": "MOVE_IMPRISON"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_ANCIENT_POWER"
-      },
-      {
-        "Level": 22,
-        "Move": "MOVE_ICE_BEAM"
-      },
-      {
-        "Level": 29,
-        "Move": "MOVE_DRAGON_BREATH"
-      },
-      {
-        "Level": 36,
-        "Move": "MOVE_SLASH"
-      },
-      {
-        "Level": 43,
-        "Move": "MOVE_FUSION_FLARE"
-      },
-      {
-        "Level": 50,
-        "Move": "MOVE_ICE_BURN"
-      },
-      {
-        "Level": 57,
-        "Move": "MOVE_DRAGON_PULSE"
-      },
-      {
-        "Level": 64,
-        "Move": "MOVE_IMPRISON"
-      },
-      {
-        "Level": 71,
-        "Move": "MOVE_ENDEAVOR"
-      },
-      {
-        "Level": 78,
-        "Move": "MOVE_BLIZZARD"
-      },
-      {
-        "Level": 85,
-        "Move": "MOVE_OUTRAGE"
-      },
-      {
-        "Level": 92,
-        "Move": "MOVE_HYPER_VOICE"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_HONE_CLAWS",
-      "MOVE_DRAGON_CLAW",
-      "MOVE_TOXIC",
-      "MOVE_HAIL",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_ICE_BEAM",
-      "MOVE_BLIZZARD",
-      "MOVE_HYPER_BEAM",
-      "MOVE_LIGHT_SCREEN",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_ROOST",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_SHADOW_BALL",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_REFLECT",
-      "MOVE_ROCK_TOMB",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_ROUND",
-      "MOVE_ECHOED_VOICE",
-      "MOVE_STEEL_WING",
-      "MOVE_FOCUS_BLAST",
-      "MOVE_FLING",
-      "MOVE_SHADOW_CLAW",
-      "MOVE_PAYBACK",
-      "MOVE_GIGA_IMPACT",
-      "MOVE_STONE_EDGE",
-      "MOVE_ROCK_SLIDE",
-      "MOVE_DRAGON_TAIL",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_FLASH_CANNON",
-      "MOVE_ROCK_SMASH",
-      "MOVE_CONFIDE",
-      "MOVE_CUT",
-      "MOVE_FLY",
-      "MOVE_STRENGTH"
-    ],
-    "EggMoves": [],
-    "TutorMoves": [
-      "MOVE_DRACO_METEOR"
-    ]
-  },
-  "FLOETTE_ETERNAL": {
-    "LevelMoves": [
-      {
-        "Level": 1,
-        "Move": "MOVE_TACKLE"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_VINE_WHIP"
-      },
-      {
-        "Level": 6,
-        "Move": "MOVE_FAIRY_WIND"
-      },
-      {
-        "Level": 10,
-        "Move": "MOVE_LUCKY_CHANT"
-      },
-      {
-        "Level": 15,
-        "Move": "MOVE_RAZOR_LEAF"
-      },
-      {
-        "Level": 20,
-        "Move": "MOVE_WISH"
-      },
-      {
-        "Level": 25,
-        "Move": "MOVE_MAGICAL_LEAF"
-      },
-      {
-        "Level": 27,
-        "Move": "MOVE_GRASSY_TERRAIN"
-      },
-      {
-        "Level": 33,
-        "Move": "MOVE_PETAL_BLIZZARD"
-      },
-      {
-        "Level": 38,
-        "Move": "MOVE_AROMATHERAPY"
-      },
-      {
-        "Level": 43,
-        "Move": "MOVE_MISTY_TERRAIN"
-      },
-      {
-        "Level": 46,
-        "Move": "MOVE_MOONBLAST"
-      },
-      {
-        "Level": 51,
-        "Move": "MOVE_PETAL_DANCE"
-      },
-      {
-        "Level": 58,
-        "Move": "MOVE_SOLAR_BEAM"
-      }
-    ],
-    "PreEvoMoves": [],
-    "TMMoves": [
-      "MOVE_CALM_MIND",
-      "MOVE_TOXIC",
-      "MOVE_HIDDEN_POWER",
-      "MOVE_SUNNY_DAY",
-      "MOVE_PROTECT",
-      "MOVE_RAIN_DANCE",
-      "MOVE_SAFEGUARD",
-      "MOVE_FRUSTRATION",
-      "MOVE_SOLAR_BEAM",
-      "MOVE_RETURN",
-      "MOVE_PSYCHIC",
-      "MOVE_DOUBLE_TEAM",
-      "MOVE_FACADE",
-      "MOVE_REST",
-      "MOVE_ATTRACT",
-      "MOVE_ROUND",
-      "MOVE_ECHOED_VOICE",
-      "MOVE_ENERGY_BALL",
-      "MOVE_FLASH",
-      "MOVE_GRASS_KNOT",
-      "MOVE_SWAGGER",
-      "MOVE_SLEEP_TALK",
-      "MOVE_SUBSTITUTE",
-      "MOVE_NATURE_POWER",
-      "MOVE_DAZZLING_GLEAM",
-      "MOVE_CONFIDE"
-    ],
-    "EggMoves": [
-      "MOVE_CAMOUFLAGE",
-      "MOVE_CAPTIVATE",
-      "MOVE_COPYCAT"
-    ],
-    "TutorMoves": []
-  },
-  "MEOWSTIC_F": {
->>>>>>> UseToPullUpdate
     "LevelMoves": [
       {
         "Level": 1,
@@ -135812,7 +133334,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -135972,7 +133494,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -136134,7 +133656,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -136321,7 +133843,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -136506,7 +134028,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -136690,7 +134212,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -136884,7 +134406,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -137058,7 +134580,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -137213,7 +134735,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -137382,7 +134904,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -138799,7 +136321,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -139012,7 +136534,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -140169,7 +137691,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -140320,7 +137842,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -140493,7 +138015,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -140695,7 +138217,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -140890,7 +138412,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -141608,7 +139130,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -141790,7 +139312,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -142139,7 +139661,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_BODY_SLAM",
@@ -142690,7 +140212,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -142897,7 +140419,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -144347,7 +141869,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
@@ -145041,7 +142563,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -145192,7 +142714,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
@@ -145351,7 +142873,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_OVERHEAT",
       "MOVE_RAZOR_WIND",
@@ -145527,7 +143049,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -145692,7 +143214,7 @@
       "MOVE_SANDSTORM",
       "MOVE_ROCK_TOMB",
       "MOVE_TORMENT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_FACADE",
       "MOVE_SECRET_POWER",
@@ -146331,7 +143853,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -146519,7 +144041,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -146855,7 +144377,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -147017,7 +144539,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
 
@@ -149608,7 +147130,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
 
@@ -149791,7 +147313,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_BODY_SLAM",
@@ -150770,7 +148292,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -151133,7 +148655,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -152571,7 +150093,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -152911,7 +150433,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -153072,7 +150594,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -153622,7 +151144,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
 
       "MOVE_TAKE_DOWN",
@@ -154428,7 +151950,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
 
       "MOVE_TAKE_DOWN",
@@ -154606,7 +152128,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -156592,7 +154114,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -156781,7 +154303,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -157148,7 +154670,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -157478,7 +155000,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_WHIRLWIND",
@@ -157841,7 +155363,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
 
       "MOVE_TAKE_DOWN",
@@ -158422,7 +155944,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -158577,7 +156099,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -158751,7 +156273,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -159853,7 +157375,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -160008,7 +157530,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -160153,7 +157675,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -160292,7 +157814,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
       "MOVE_WHIRLWIND",
@@ -160454,7 +157976,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -160910,7 +158432,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -161055,7 +158577,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -163395,7 +160917,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -163944,7 +161466,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
 
@@ -164140,7 +161662,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
 
@@ -165660,7 +163182,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -165822,7 +163344,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -166012,7 +163534,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_MEGA_KICK",
@@ -166232,7 +163754,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -166463,7 +163985,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -167082,7 +164604,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -167301,7 +164823,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -168501,7 +166023,7 @@
     ],
     "TutorMoves": []
   },
-  "INDEEDEE_MALE": {
+  "INDEEDEE_M": {
     "LevelMoves": [
       {
         "Level": 1,
@@ -168895,7 +166417,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -170243,7 +167765,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
 
       "MOVE_TAKE_DOWN",
@@ -170425,7 +167947,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_BODY_SLAM",
 
@@ -171144,7 +168666,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-  "URSHIFU_SINGLE_STRIKE_STYLE": {
+  "URSHIFU_SINGLE_STRIKE": {
     "LevelMoves": [
       {
         "Level": 0,
@@ -171656,7 +169178,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -172507,7 +170029,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-  "CALYREX_ICE_RIDER": {
+  "CALYREX_ICE": {
     "LevelMoves": [
       {
         "Level": 1,
@@ -172775,7 +170297,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-  "CALYREX_SHADOW_RIDER": {
+  "CALYREX_SHADOW": {
     "LevelMoves": [
       {
         "Level": 1,
@@ -173134,7 +170656,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_MEGA_KICK",
       "MOVE_BODY_SLAM",
@@ -173329,7 +170851,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
 
@@ -173530,7 +171052,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -173747,7 +171269,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_MEGA_KICK",
@@ -174166,7 +171688,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -175065,7 +172587,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
@@ -176234,7 +173756,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -176383,7 +173905,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -176540,7 +174062,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -176605,7 +174127,7 @@
     "EggMoves": [],
     "TutorMoves": []
   },
-  "OINKOLOGNE_FEMALE": {
+  "OINKOLOGNE_F": {
     "LevelMoves": [
       {
         "Level": 1,
@@ -176692,7 +174214,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -176837,7 +174359,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -176995,7 +174517,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -177147,7 +174669,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -177309,7 +174831,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -177484,7 +175006,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -177645,7 +175167,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
 
       "MOVE_TAKE_DOWN",
@@ -177828,7 +175350,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_MEGA_PUNCH",
 
       "MOVE_TAKE_DOWN",
@@ -178003,7 +175525,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -178159,7 +175681,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -179043,7 +176565,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -180759,7 +178281,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -180929,7 +178451,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_SWORDS_DANCE",
@@ -181092,7 +178614,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -181258,7 +178780,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -181420,7 +178942,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -181569,7 +179091,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -182087,7 +179609,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
 
@@ -182243,7 +179765,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -182402,7 +179924,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
 
@@ -182535,7 +180057,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -182706,7 +180228,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
 
       "MOVE_TAKE_DOWN",
@@ -182866,7 +180388,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
 
@@ -183029,7 +180551,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SNATCH",
       "MOVE_MEGA_KICK",
@@ -183200,7 +180722,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SWORDS_DANCE",
 
@@ -183354,7 +180876,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SWORDS_DANCE",
 
@@ -183518,7 +181040,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_SWORDS_DANCE",
 
@@ -183952,7 +181474,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -184462,7 +181984,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -184643,7 +182165,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_BODY_SLAM",
 
@@ -184805,7 +182327,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
@@ -185457,7 +182979,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -185620,7 +183142,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
 
       "MOVE_TAKE_DOWN",
       "MOVE_DOUBLE_EDGE",
@@ -185778,7 +183300,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
@@ -186730,7 +184252,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_OVERHEAT",
       "MOVE_MEGA_PUNCH",
       "MOVE_SWORDS_DANCE",
@@ -187133,7 +184655,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SKILL_SWAP",
       "MOVE_RAZOR_WIND",
       "MOVE_MEGA_KICK",
@@ -187374,7 +184896,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_RAZOR_WIND",
       "MOVE_SWORDS_DANCE",
       "MOVE_HORN_DRILL",
@@ -187601,7 +185123,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
 
@@ -188183,7 +185705,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_SWORDS_DANCE",
       "MOVE_BODY_SLAM",
@@ -189043,7 +186565,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_BODY_SLAM",
 
       "MOVE_TAKE_DOWN",
@@ -190337,7 +187859,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -190457,7 +187979,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
 
@@ -192870,7 +190392,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
       "MOVE_MEGA_PUNCH",
       "MOVE_BODY_SLAM",
@@ -193048,7 +190570,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_SNATCH",
 
       "MOVE_TAKE_DOWN",
@@ -193205,7 +190727,7 @@
       "MOVE_SECRET_POWER",
       "MOVE_REST",
       "MOVE_ATTRACT",
-      "MOVE_THEIF",
+      "MOVE_THIEF",
       "MOVE_STEEL_WING",
       "MOVE_SNATCH",
       "MOVE_RAZOR_WIND",
