@@ -12501,11 +12501,6 @@ const struct Item gItemsInfo[] =
         .name = ITEM_NAME("TM14"),
         .price = 5500,
         .description = COMPOUND_STRING(
-        #if B_USE_FROSTBITE == TRUE
-            "A snow-and-wind\n"
-            "attack that may\n"
-            "inflict frostbite."),
-        #else
             "A brutal snow-and-\n"
             "wind attack that\n"
             "may freeze the foe."),

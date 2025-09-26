@@ -38,9 +38,6 @@ static void NONNULL BagPocket_CompactItems(struct BagPocket *pocket);
 
 EWRAM_DATA struct BagPocket gBagPockets[POCKETS_COUNT] = {0};
 
-<<<<<<< HEAD
-static u16 GetBagItemQuantity(u16 *quantity)
-=======
 #include "data/pokemon/item_effects.h"
 #include "data/items.h"
 
@@ -48,7 +45,6 @@ static u16 GetBagItemQuantity(u16 *quantity)
 #define UNPACK_HM_ITEM_ID(_hm) [CAT(ENUM_TM_HM_, _hm) + 1] = { CAT(ITEM_HM_, _hm), CAT(MOVE_, _hm) },
 
 const struct TmHmIndexKey gTMHMItemMoveIds[NUM_ALL_MACHINES + 1] =
->>>>>>> UseToPullUpdate
 {
     [0] = { ITEM_NONE, MOVE_NONE }, // Failsafe
     FOREACH_TM(UNPACK_TM_ITEM_ID)
