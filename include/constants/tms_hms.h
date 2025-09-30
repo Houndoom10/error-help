@@ -1,7 +1,7 @@
 #ifndef GUARD_CONSTANTS_TMS_HMS_H
 #define GUARD_CONSTANTS_TMS_HMS_H
 
-#define FOREACH_TM(F) \
+#define FOREACH_TM1(F) \
     F(FOCUS_PUNCH) \
     F(DRAGON_CLAW) \
     F(WATER_PULSE) \
@@ -342,7 +342,9 @@
     F(BOOMBURST) \
     F(ICICLE_CRASH) \
     F(TAILWIND) \
-    F(STORM_THROW) \
+    F(STORM_THROW) 
+
+#define FOREACH_TM2(F) \
     F(SKY_UPPERCUT) \
     F(QUICK_GUARD) \
     F(WIDE_GUARD) \
@@ -357,6 +359,10 @@
     F(ICE_HAMMER) \
     F(WOOD_HAMMER) \
     F(METEOR_MASH) \
+
+#define FOREACH_TM(F) \
+   FOREACH_TM1(F) \
+   FOREACH_TM2(F)
 
 
 #define FOREACH_HM(F) \
