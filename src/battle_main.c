@@ -5640,7 +5640,7 @@ static void FreeResetData_ReturnToOvOrDoEvolutions(void)
             TryIncrementSpeciesSearchLevel();
         }
         else
-            gSaveBlock3Ptr->dexNavChain = 0;
+    //      gSaveBlock3Ptr->dexNavChain = 0;
 
         gDexNavSpecies = SPECIES_NONE;
         ResetSpriteData();

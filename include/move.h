@@ -288,6 +288,11 @@ static inline bool32 IsPunchingMove(u32 moveId)
     return gMovesInfo[SanitizeMoveId(moveId)].punchingMove;
 }
 
+static inline bool32 IsKickingMove(u32 moveId)
+{
+    return gMovesInfo[SanitizeMoveId(moveId)].kickingMove;
+}
+
 static inline bool32 IsBitingMove(u32 moveId)
 {
     return gMovesInfo[SanitizeMoveId(moveId)].bitingMove;
