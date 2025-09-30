@@ -3506,28 +3506,28 @@ static const struct TrainerMon sParty_TateAndLiza1[] = {
     {
     .iv = TRAINER_PARTY_IVS(30, 30, 30, 30, 30, 30),
     .lvl = 40,
-    .species = SPECIES_MEOWSTIC_MALE,
+    .species = SPECIES_MEOWSTIC_M,
     .heldItem = ITEM_NONE,
     .moves = {MOVE_HELPING_HAND, MOVE_FAKE_OUT, MOVE_PSYCHIC, MOVE_REFLECT}
     },
     {
     .iv = TRAINER_PARTY_IVS(30, 30, 30, 30, 30, 30),
     .lvl = 40,
-    .species = SPECIES_MEOWSTIC_FEMALE,
+    .species = SPECIES_MEOWSTIC_F,
     .heldItem = ITEM_NONE,
     .moves = {MOVE_STORED_POWER, MOVE_CHARGE_BEAM, MOVE_PSYCHIC, MOVE_LIGHT_SCREEN}
     },
     {
     .iv = TRAINER_PARTY_IVS(30, 30, 30, 30, 30, 30),
     .lvl = 40,
-    .species = SPECIES_INDEEDEE_MALE,
+    .species = SPECIES_INDEEDEE_M,
     .heldItem = ITEM_NONE,
     .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_AFTER_YOU, MOVE_DISARMING_VOICE}
     },
     {
     .iv = TRAINER_PARTY_IVS(30, 30, 30, 30, 30, 30),
     .lvl = 40,
-    .species = SPECIES_INDEEDEE_FEMALE,
+    .species = SPECIES_INDEEDEE_F,
     .heldItem = ITEM_NONE,
     .moves = {MOVE_PSYCHIC, MOVE_FOLLOW_ME, MOVE_DISARMING_VOICE, MOVE_HELPING_HAND}
     },
