@@ -841,6 +841,25 @@ bool8 IsWeatherNotFadingIn(void)
     return (gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN);
 }
 
+// Updates a sprite palette based on the current time of day.
+// Works the same way as ApplyWeatherColorMapToPals but for a single palette.
+void UpdateSpritePaletteWithTime(u8 spritePaletteIndex)
+{
+    u16 paletteIndex = 16 + spritePaletteIndex;   // Sprite palettes start at index 16
+    paletteIndex = PLTT_ID(paletteIndex);
+
+    // First, restore the unfaded palette
+    CpuFastCopy(gPlttBufferUnfaded + paletteIndex,
+                gPlttBufferFaded   + paletteIndex,
+                PLTT_SIZE_4BPP);
+
+    // Apply the time-of-day color map (if it exists)
+    // gTimeOfDay is expected to be 0 = morning, 1 = day, 2 = evening, 3 = night
+    if (gTimeOfDay > 0)
+        ApplyColorMap(paletteIndex, 1, gTimeOfDay);
+}
+
+
 void UpdateSpritePaletteWithWeather(u8 spritePaletteIndex, bool8 allowFog)
 {
     u16 paletteIndex = 16 + spritePaletteIndex;

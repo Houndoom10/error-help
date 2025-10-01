@@ -25,9 +25,12 @@ static void ApplyNewEncryptionKeyToAllEncryptedData(u32 encryptionKey);
 
 struct LoadedSaveData
 {
- /*0x0000*/ struct Bag bag;
- /*0x02E8*/ struct Mail mail[MAIL_COUNT];
+    /*0x0000*/ struct ItemSlot bagPocket_Items[BAG_ITEMS_COUNT];
+    /*0x????*/ struct ItemSlot bagPocket_PokeBalls[BAG_POKEBALLS_COUNT];
+    /*followed by mail*/
+    /*0x02E8*/ struct Mail mail[MAIL_COUNT];
 };
+
 
 // EWRAM DATA
 EWRAM_DATA struct SaveBlock3 gSaveblock3 = {};
@@ -255,8 +258,14 @@ void LoadPlayerBag(void)
 {
     int i;
 
-    // load player bag.
-    memcpy(&gLoadedSaveData.bag, &gSaveBlock1Ptr->bag, sizeof(struct Bag));
+    // load player bag pockets (minimal: Items and Poké Balls)
+    memcpy(gLoadedSaveData.bagPocket_Items,
+           gSaveBlock1Ptr->bagPocket_Items,
+           sizeof(gSaveBlock1Ptr->bagPocket_Items));
+
+    memcpy(gLoadedSaveData.bagPocket_PokeBalls,
+           gSaveBlock1Ptr->bagPocket_PokeBalls,
+           sizeof(gSaveBlock1Ptr->bagPocket_PokeBalls));
 
     // load mail.
     for (i = 0; i < MAIL_COUNT; i++)
@@ -265,13 +274,20 @@ void LoadPlayerBag(void)
     gLastEncryptionKey = gSaveBlock2Ptr->encryptionKey;
 }
 
+
 void SavePlayerBag(void)
 {
     int i;
     u32 encryptionKeyBackup;
 
-    // save player bag.
-    memcpy(&gSaveBlock1Ptr->bag, &gLoadedSaveData.bag, sizeof(struct Bag));
+    // save player bag pockets (minimal: Items and Poké Balls)
+    memcpy(gSaveBlock1Ptr->bagPocket_Items,
+           gLoadedSaveData.bagPocket_Items,
+           sizeof(gLoadedSaveData.bagPocket_Items));
+
+    memcpy(gSaveBlock1Ptr->bagPocket_PokeBalls,
+           gLoadedSaveData.bagPocket_PokeBalls,
+           sizeof(gLoadedSaveData.bagPocket_PokeBalls));
 
     // save mail.
     for (i = 0; i < MAIL_COUNT; i++)
@@ -280,8 +296,9 @@ void SavePlayerBag(void)
     encryptionKeyBackup = gSaveBlock2Ptr->encryptionKey;
     gSaveBlock2Ptr->encryptionKey = gLastEncryptionKey;
     ApplyNewEncryptionKeyToBagItems(encryptionKeyBackup);
-    gSaveBlock2Ptr->encryptionKey = encryptionKeyBackup; // updated twice?
+    gSaveBlock2Ptr->encryptionKey = encryptionKeyBackup;
 }
+
 
 void ApplyNewEncryptionKeyToHword(u16 *hWord, u32 newKey)
 {

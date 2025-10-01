@@ -360,7 +360,7 @@ static void FindMapsWithMon(u16 species)
     // Add roamers to the area map
     for (i = 0; i < ROAMER_COUNT; i++)
     {
-        roamer = &gSaveBlock1Ptr->roamer[i];
+        roamer = &gSaveBlock1Ptr->roamer;
         if (species == roamer->species && roamer->active)
         {
             // This is a roamer's species, show where this roamer is currently

@@ -2382,16 +2382,27 @@ static void PrepareBagForWallyTutorial(void)
     u32 i;
 
     sTempWallyBag = AllocZeroed(sizeof(*sTempWallyBag));
-    memcpy(sTempWallyBag->bagPocket_Items, gSaveBlock1Ptr->bag.items, sizeof(gSaveBlock1Ptr->bag.items));
-    memcpy(sTempWallyBag->bagPocket_PokeBalls, gSaveBlock1Ptr->bag.pokeBalls, sizeof(gSaveBlock1Ptr->bag.pokeBalls));
+
+    // Save player's items and Poké Balls
+    memcpy(sTempWallyBag->bagPocket_Items,
+           gSaveBlock1Ptr->bagPocket_Items,
+           sizeof(gSaveBlock1Ptr->bagPocket_Items));
+
+    memcpy(sTempWallyBag->bagPocket_PokeBalls,
+           gSaveBlock1Ptr->bagPocket_PokeBalls,
+           sizeof(gSaveBlock1Ptr->bagPocket_PokeBalls));
+
     sTempWallyBag->pocket = gBagPosition.pocket;
     for (i = 0; i < POCKETS_COUNT; i++)
     {
         sTempWallyBag->cursorPosition[i] = gBagPosition.cursorPosition[i];
         sTempWallyBag->scrollPosition[i] = gBagPosition.scrollPosition[i];
     }
-    memset(gSaveBlock1Ptr->bag.items, 0, sizeof(gSaveBlock1Ptr->bag.items));
-    memset(gSaveBlock1Ptr->bag.pokeBalls, 0, sizeof(gSaveBlock1Ptr->bag.pokeBalls));
+
+    // Clear the player's bag pockets so Wally has a clean setup
+    memset(gSaveBlock1Ptr->bagPocket_Items, 0, sizeof(gSaveBlock1Ptr->bagPocket_Items));
+    memset(gSaveBlock1Ptr->bagPocket_PokeBalls, 0, sizeof(gSaveBlock1Ptr->bagPocket_PokeBalls));
+
     ResetBagScrollPositions();
 }
 
@@ -2399,16 +2410,25 @@ static void RestoreBagAfterWallyTutorial(void)
 {
     u32 i;
 
-    memcpy(gSaveBlock1Ptr->bag.items, sTempWallyBag->bagPocket_Items, sizeof(sTempWallyBag->bagPocket_Items));
-    memcpy(gSaveBlock1Ptr->bag.pokeBalls, sTempWallyBag->bagPocket_PokeBalls, sizeof(sTempWallyBag->bagPocket_PokeBalls));
+    // Restore player's items and Poké Balls
+    memcpy(gSaveBlock1Ptr->bagPocket_Items,
+           sTempWallyBag->bagPocket_Items,
+           sizeof(sTempWallyBag->bagPocket_Items));
+
+    memcpy(gSaveBlock1Ptr->bagPocket_PokeBalls,
+           sTempWallyBag->bagPocket_PokeBalls,
+           sizeof(sTempWallyBag->bagPocket_PokeBalls));
+
     gBagPosition.pocket = sTempWallyBag->pocket;
     for (i = 0; i < POCKETS_COUNT; i++)
     {
         gBagPosition.cursorPosition[i] = sTempWallyBag->cursorPosition[i];
         gBagPosition.scrollPosition[i] = sTempWallyBag->scrollPosition[i];
     }
+
     Free(sTempWallyBag);
 }
+
 
 void DoWallyTutorialBagMenu(void)
 {

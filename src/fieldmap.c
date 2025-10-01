@@ -1,4 +1,5 @@
 #include "global.h"
+#include "global.fieldmap.h"
 #include "battle_pyramid.h"
 #include "bg.h"
 #include "fieldmap.h"

@@ -17,7 +17,6 @@
 #include "field_weather.h"
 #include "graphics.h"
 #include "item.h"
-#include "level_caps.h"
 #include "link.h"
 #include "main.h"
 #include "overworld.h"

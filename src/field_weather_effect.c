@@ -1355,6 +1355,25 @@ static void CreateFogHorizontalSprites(void);
 static void DestroyFogHorizontalSprites(void);
 
 // Updates just the color of shadows to match special weather blending
+
+// Updates a sprite palette based on the current time of day.
+// Works the same way as ApplyWeatherColorMapToPals but for a single palette.
+void UpdateSpritePaletteWithTime(u8 spritePaletteIndex)
+{
+    u16 paletteIndex = 16 + spritePaletteIndex;   // Sprite palettes start at index 16
+    paletteIndex = PLTT_ID(paletteIndex);
+
+    // First, restore the unfaded palette
+    CpuFastCopy(gPlttBufferUnfaded + paletteIndex,
+                gPlttBufferFaded   + paletteIndex,
+                PLTT_SIZE_4BPP);
+
+    // Apply the time-of-day color map (if it exists)
+    // gTimeOfDay is expected to be 0 = morning, 1 = day, 2 = evening, 3 = night
+    if (gTimeOfDay > 0)
+        ApplyColorMap(paletteIndex, 1, gTimeOfDay);
+}
+
 u8 UpdateShadowColor(u16 color)
 {
     u8 paletteNum = IndexOfSpritePaletteTag(TAG_WEATHER_START);

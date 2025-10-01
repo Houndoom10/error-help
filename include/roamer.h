@@ -1,6 +1,8 @@
 #ifndef GUARD_ROAMER_H
 #define GUARD_ROAMER_H
 
+#define ROAMER(i) (&gSaveBlock1Ptr->roamers[i])
+
 void DeactivateAllRoamers(void);
 void InitRoamer(void);
 void UpdateLocationHistoryForRoamer(void);
